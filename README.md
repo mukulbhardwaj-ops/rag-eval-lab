@@ -35,8 +35,8 @@ the answers (exact McNemar test). The gap between dense and hybrid is too small 
 4. **The dev questions were too optimistic.** Dense search found the right document for 88% of the 16
    answerable dev questions, but only 62% of the 40 in the test set.
 
-Next, I would check in code that the cited passage really mentions the function in the answer, and
-decline if it doesn't. For search, I would try a reranker or rewriting the question.
+Two next steps follow from this: check in code that the cited passage really mentions the function in
+the answer, declining if it doesn't, and improve search with a reranker or by rewriting the question.
 
 ## How it works
 
@@ -105,15 +105,16 @@ use another address.
 ## Limits
 
 - **The answer check is simple.** It looks for the right function name or a short pattern, so it makes
-  mistakes. I read every dense answer and every failure of the other two methods. I would reject one
-  dense answer (t09, which gives the wrong number of cut points) and accept three hybrid answers that
-  cite a closely related page (t02, t28, t31). That would put both at 32/48.
-- **I renamed the failure labels after reading the test answers**, because the first version blamed the
-  model for some search failures. No score changed.
+  mistakes. Reading every dense answer, and every failure of the other two methods, gives a slightly
+  different picture: one dense answer should fail (t09, which gives the wrong number of cut points),
+  and three hybrid answers citing a closely related page should pass (t02, t28, t31). That puts both
+  at 32/48.
+- **The failure labels were renamed after the test answers were read**, because the first version blamed
+  the model for some search failures. No score changed.
 - **One small model, one run, 68 questions written by one person.** Treat the percentages as rough.
 - **Only docstrings are searched**, not the full Python documentation. Some needs are described there in
   very different words, which makes the paraphrase questions hard.
-- The Docker image is built in CI, but I have not run it with a model.
+- The Docker image is built in CI, but it has not been run with a model.
 
 ## Project layout
 
