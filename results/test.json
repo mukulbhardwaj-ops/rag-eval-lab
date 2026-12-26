@@ -1,0 +1,4759 @@
+{
+ "split": "test",
+ "chat_model": "qwen3:4b",
+ "embed_model": "nomic-embed-text",
+ "top_k": 5,
+ "retrieval": {
+  "bm25_plain": [
+   {
+    "id": "t01",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 1.6306670004269108,
+    "top5": [
+     "os.makedirs",
+     "pathlib.Path.mkdir",
+     "pathlib.Path.touch",
+     "os.execl",
+     "sqlite3.Blob.seek"
+    ]
+   },
+   {
+    "id": "t02",
+    "type": "keyword",
+    "rank": 6,
+    "ms": 0.24158299856935628,
+    "top5": [
+     "subprocess.call",
+     "subprocess.check_call",
+     "subprocess.CompletedProcess",
+     "subprocess.CalledProcessError",
+     "subprocess.getoutput"
+    ]
+   },
+   {
+    "id": "t03",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.17870900046546012,
+    "top5": [
+     "shutil.copy2",
+     "shutil.copyfileobj",
+     "shutil.copy",
+     "shutil.copyfile",
+     "shutil.move"
+    ]
+   },
+   {
+    "id": "t04",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.06795900117140263,
+    "top5": [
+     "math.isclose",
+     "math.log",
+     "math.acosh",
+     "math.asinh",
+     "math.atanh"
+    ]
+   },
+   {
+    "id": "t05",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.11916699804714881,
+    "top5": [
+     "asyncio.gather",
+     "signal.siginterrupt",
+     "asyncio.Event.wait",
+     "asyncio.Event.clear",
+     "asyncio.Event"
+    ]
+   },
+   {
+    "id": "t06",
+    "type": "keyword",
+    "rank": null,
+    "ms": 0.1470829993195366,
+    "top5": [
+     "logging.critical",
+     "logging.debug",
+     "logging.error",
+     "logging.info",
+     "logging.warning"
+    ]
+   },
+   {
+    "id": "t07",
+    "type": "keyword",
+    "rank": 6,
+    "ms": 0.0681669989717193,
+    "top5": [
+     "dataclasses.is_dataclass",
+     "dataclasses.replace",
+     "dataclasses.fields",
+     "dataclasses.make_dataclass",
+     "dataclasses.field"
+    ]
+   },
+   {
+    "id": "t08",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.14541600103257224,
+    "top5": [
+     "pathlib.PurePath.with_suffix",
+     "shutil.which",
+     "pathlib.Path.absolute",
+     "os.pathconf",
+     "os.path.normcase"
+    ]
+   },
+   {
+    "id": "t09",
+    "type": "keyword",
+    "rank": 2,
+    "ms": 0.23120799960452132,
+    "top5": [
+     "statistics.NormalDist.quantiles",
+     "statistics.quantiles",
+     "statistics.NormalDist.samples",
+     "difflib.Differ",
+     "difflib.context_diff"
+    ]
+   },
+   {
+    "id": "t10",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.16141699961735867,
+    "top5": [
+     "pathlib.Path.unlink",
+     "os.remove",
+     "os.unlink",
+     "os.utime",
+     "os.stat"
+    ]
+   },
+   {
+    "id": "t11",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.1216669988934882,
+    "top5": [
+     "fractions.Fraction.limit_denominator",
+     "functools.cmp_to_key",
+     "functools.singledispatch",
+     "itertools.filterfalse",
+     "functools.update_wrapper"
+    ]
+   },
+   {
+    "id": "t12",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.052583000069716945,
+    "top5": [
+     "collections.OrderedDict.move_to_end",
+     "collections.OrderedDict",
+     "collections.OrderedDict.clear",
+     "collections.OrderedDict.fromkeys",
+     "collections.OrderedDict.popitem"
+    ]
+   },
+   {
+    "id": "t13",
+    "type": "keyword",
+    "rank": 3,
+    "ms": 0.13320899961399846,
+    "top5": [
+     "subprocess.check_call",
+     "subprocess.CompletedProcess.check_returncode",
+     "subprocess.check_output",
+     "subprocess",
+     "subprocess.run"
+    ]
+   },
+   {
+    "id": "t14",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.08379199789487757,
+    "top5": [
+     "html.escape",
+     "urllib.parse.quote_plus",
+     "html",
+     "html.unescape",
+     "shlex.quote"
+    ]
+   },
+   {
+    "id": "t15",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.18445900059305131,
+    "top5": [
+     "secrets",
+     "difflib.Differ.compare",
+     "hash",
+     "functools.cmp_to_key",
+     "decimal.Decimal.compare_total"
+    ]
+   },
+   {
+    "id": "t16",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.13050000052317046,
+    "top5": [
+     "asyncio.shield",
+     "open",
+     "warnings.warn_explicit",
+     "json.JSONEncoder.default",
+     "zipfile.LargeZipFile"
+    ]
+   },
+   {
+    "id": "t17",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 0.10999999722116627,
+    "top5": [
+     "shutil.disk_usage",
+     "str.ljust",
+     "os.path.splitdrive",
+     "ImportError",
+     "pathlib.PurePath.is_absolute"
+    ]
+   },
+   {
+    "id": "t18",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.0939170022320468,
+    "top5": [
+     "pathlib.Path.exists",
+     "signal.default_int_handler",
+     "isinstance",
+     "issubclass",
+     "asyncio.AbstractChildWatcher.is_active"
+    ]
+   },
+   {
+    "id": "t19",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.14849999934085645,
+    "top5": [
+     "decimal.Decimal.scaleb",
+     "decimal.Decimal.rotate",
+     "decimal.Decimal.shift",
+     "difflib.SequenceMatcher.set_seq1",
+     "difflib.SequenceMatcher.set_seq2"
+    ]
+   },
+   {
+    "id": "t20",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.19887500093318522,
+    "top5": [
+     "datetime.date.fromisoformat",
+     "datetime.datetime.date",
+     "datetime.date.isoformat",
+     "datetime.date.fromisocalendar",
+     "datetime.date.fromordinal"
+    ]
+   },
+   {
+    "id": "t21",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 0.12354199861874804,
+    "top5": [
+     "calendar.monthrange",
+     "calendar.Calendar.monthdayscalendar",
+     "calendar.Calendar.itermonthdays",
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.Calendar.itermonthdays2"
+    ]
+   },
+   {
+    "id": "t22",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.10758399730548263,
+    "top5": [
+     "delattr",
+     "logging.LoggerAdapter.process",
+     "asyncio.Future.done",
+     "zipfile",
+     "asyncio.Future.set_exception"
+    ]
+   },
+   {
+    "id": "t23",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.14700000247103162,
+    "top5": [
+     "unittest.mock.AsyncMock",
+     "uuid.getnode",
+     "asyncio.Runner",
+     "asyncio.Queue.put_nowait",
+     "threading.RLock"
+    ]
+   },
+   {
+    "id": "t24",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.10408299931441434,
+    "top5": [
+     "contextlib.aclosing",
+     "typing.no_type_check_decorator",
+     "anext",
+     "unittest.mock.AsyncMock",
+     "struct"
+    ]
+   },
+   {
+    "id": "t25",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.1388749988109339,
+    "top5": [
+     "subprocess",
+     "threading.Timer.cancel",
+     "threading.Timer",
+     "datetime",
+     "asyncio.FastChildWatcher"
+    ]
+   },
+   {
+    "id": "t26",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 0.18470900249667466,
+    "top5": [
+     "heapq.merge",
+     "pathlib.PurePath.joinpath",
+     "unittest.mock.seal",
+     "sqlite3.Connection.enable_load_extension",
+     "bisect.bisect"
+    ]
+   },
+   {
+    "id": "t27",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.158124999870779,
+    "top5": [
+     "secrets.token_urlsafe",
+     "os.device_encoding",
+     "logging.LogRecord.getMessage",
+     "urllib.parse.quote_plus",
+     "argparse.ArgumentTypeError"
+    ]
+   },
+   {
+    "id": "t28",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.16775000040070154,
+    "top5": [
+     "statistics.NormalDist.overlap",
+     "print",
+     "open",
+     "difflib",
+     "typing.IO"
+    ]
+   },
+   {
+    "id": "t29",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.17554200167069212,
+    "top5": [
+     "logging.Handler.handle",
+     "bytes",
+     "logging.Filter.filter",
+     "tuple",
+     "decimal.Decimal.copy_abs"
+    ]
+   },
+   {
+    "id": "t30",
+    "type": "paraphrase",
+    "rank": 8,
+    "ms": 0.13595799828181043,
+    "top5": [
+     "zipfile.PyZipFile.writepy",
+     "zipfile.ZipFile.testzip",
+     "functools",
+     "contextlib.ExitStack",
+     "re"
+    ]
+   },
+   {
+    "id": "t31",
+    "type": "paraphrase",
+    "rank": 9,
+    "ms": 0.11608400018303655,
+    "top5": [
+     "calendar.Calendar.yeardayscalendar",
+     "typing.ParamSpec",
+     "bytes.fromhex",
+     "bytearray.fromhex",
+     "calendar.Calendar.yeardays2calendar"
+    ]
+   },
+   {
+    "id": "t32",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.18358299712417647,
+    "top5": [
+     "itertools.dropwhile",
+     "math.perm",
+     "sorted",
+     "inspect.currentframe",
+     "math.comb"
+    ]
+   },
+   {
+    "id": "t33",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.14241700046113692,
+    "top5": [
+     "configparser.RawConfigParser.read_dict",
+     "inspect.BoundArguments.apply_defaults",
+     "dict.fromkeys",
+     "dict",
+     "logging.makeLogRecord"
+    ]
+   },
+   {
+    "id": "t34",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.17104200014728121,
+    "top5": [
+     "inspect.getouterframes",
+     "inspect.getinnerframes",
+     "os.writev",
+     "os.readv",
+     "asyncio.AbstractEventLoop.close"
+    ]
+   },
+   {
+    "id": "t35",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.17462499818066135,
+    "top5": [
+     "random.Random.getstate",
+     "pow",
+     "functools.wraps",
+     "callable",
+     "textwrap.TextWrapper.fill"
+    ]
+   },
+   {
+    "id": "t36",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.1132910001615528,
+    "top5": [
+     "logging.setLogRecordFactory",
+     "logging.getLogRecordFactory",
+     "traceback.print_exception",
+     "logging.Handler.emit",
+     "inspect.trace"
+    ]
+   },
+   {
+    "id": "t37",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.18087499847752042,
+    "top5": [
+     "contextlib.redirect_stderr",
+     "os.access",
+     "inspect.ismethoddescriptor",
+     "complex",
+     "inspect.isgenerator"
+    ]
+   },
+   {
+    "id": "t38",
+    "type": "paraphrase",
+    "rank": 3,
+    "ms": 0.0960830002441071,
+    "top5": [
+     "inspect.getfile",
+     "csv",
+     "csv.Sniffer",
+     "contextlib.ContextDecorator",
+     "bytearray.split"
+    ]
+   },
+   {
+    "id": "t39",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.13879100151825696,
+    "top5": [
+     "os.link",
+     "asyncio.Barrier.reset",
+     "threading.Barrier.reset",
+     "getpass",
+     "getpass.getuser"
+    ]
+   },
+   {
+    "id": "t40",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 0.08604100003140047,
+    "top5": [
+     "textwrap.shorten",
+     "textwrap.TextWrapper.wrap",
+     "os.path.splitext",
+     "textwrap.wrap",
+     "struct"
+    ]
+   }
+  ],
+  "bm25_code_aware": [
+   {
+    "id": "t01",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.18774999989545904,
+    "top5": [
+     "os.makedirs",
+     "pathlib.Path.touch",
+     "pathlib.Path.mkdir",
+     "shutil.copytree",
+     "os.getenv"
+    ]
+   },
+   {
+    "id": "t02",
+    "type": "keyword",
+    "rank": null,
+    "ms": 0.21700000070268288,
+    "top5": [
+     "subprocess.call",
+     "subprocess.CompletedProcess",
+     "subprocess.CalledProcessError",
+     "subprocess.check_call",
+     "subprocess.getoutput"
+    ]
+   },
+   {
+    "id": "t03",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.19133299792883918,
+    "top5": [
+     "shutil.copy2",
+     "shutil.copyfileobj",
+     "shutil.move",
+     "shutil.copytree",
+     "shutil.copy"
+    ]
+   },
+   {
+    "id": "t04",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.08741600322537124,
+    "top5": [
+     "math.isclose",
+     "math.frexp",
+     "typing.SupportsAbs",
+     "abs",
+     "decimal.Context.copy_abs"
+    ]
+   },
+   {
+    "id": "t05",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.22541599901160225,
+    "top5": [
+     "asyncio.gather",
+     "signal.siginterrupt",
+     "asyncio.Event.wait",
+     "asyncio.Event.is_set",
+     "asyncio.Event"
+    ]
+   },
+   {
+    "id": "t06",
+    "type": "keyword",
+    "rank": 8,
+    "ms": 0.16237499949056655,
+    "top5": [
+     "logging.critical",
+     "logging.debug",
+     "logging.error",
+     "logging.info",
+     "logging.warning"
+    ]
+   },
+   {
+    "id": "t07",
+    "type": "keyword",
+    "rank": 9,
+    "ms": 0.07837500015739352,
+    "top5": [
+     "dataclasses.is_dataclass",
+     "dataclasses.replace",
+     "dataclasses.fields",
+     "dataclasses.make_dataclass",
+     "typing.dataclass_transform"
+    ]
+   },
+   {
+    "id": "t08",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.1540000012028031,
+    "top5": [
+     "pathlib.PurePath.with_suffix",
+     "bytearray.removesuffix",
+     "str.removesuffix",
+     "bytes.removesuffix",
+     "bytearray.endswith"
+    ]
+   },
+   {
+    "id": "t09",
+    "type": "keyword",
+    "rank": 2,
+    "ms": 0.21245900279609486,
+    "top5": [
+     "statistics.NormalDist.quantiles",
+     "statistics.quantiles",
+     "statistics.NormalDist.samples",
+     "statistics.fmean",
+     "statistics.NormalDist.overlap"
+    ]
+   },
+   {
+    "id": "t10",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.1602080010343343,
+    "top5": [
+     "pathlib.Path.unlink",
+     "os.remove",
+     "os.unlink",
+     "os.chown",
+     "os.utime"
+    ]
+   },
+   {
+    "id": "t11",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.13279099948704243,
+    "top5": [
+     "fractions.Fraction.limit_denominator",
+     "csv.field_size_limit",
+     "sqlite3.Connection.setlimit",
+     "fractions.Fraction.as_integer_ratio",
+     "traceback.extract_stack"
+    ]
+   },
+   {
+    "id": "t12",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.11224999980186112,
+    "top5": [
+     "collections.OrderedDict.move_to_end",
+     "collections.OrderedDict",
+     "collections.OrderedDict.fromkeys",
+     "collections.OrderedDict.clear",
+     "collections.OrderedDict.popitem"
+    ]
+   },
+   {
+    "id": "t13",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.1543750004202593,
+    "top5": [
+     "subprocess.check_output",
+     "subprocess",
+     "subprocess.check_call",
+     "subprocess.CompletedProcess.check_returncode",
+     "subprocess.CalledProcessError"
+    ]
+   },
+   {
+    "id": "t14",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.0922090002859477,
+    "top5": [
+     "html.escape",
+     "urllib.parse.quote_plus",
+     "csv",
+     "html",
+     "urllib.parse.quote_from_bytes"
+    ]
+   },
+   {
+    "id": "t15",
+    "type": "paraphrase",
+    "rank": 6,
+    "ms": 0.17645799744059332,
+    "top5": [
+     "secrets",
+     "decimal.Decimal.compare_total",
+     "decimal.Decimal.compare_total_mag",
+     "difflib.Differ.compare",
+     "hash"
+    ]
+   },
+   {
+    "id": "t16",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.16045799929997884,
+    "top5": [
+     "asyncio.shield",
+     "open",
+     "json.JSONEncoder.default",
+     "asyncio.BaseProtocol.pause_writing",
+     "gzip.GzipFile.writable"
+    ]
+   },
+   {
+    "id": "t17",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 0.11504200301715173,
+    "top5": [
+     "shutil.disk_usage",
+     "str.ljust",
+     "os.path.splitdrive",
+     "ImportError",
+     "pathlib.PurePath.is_absolute"
+    ]
+   },
+   {
+    "id": "t18",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.10333300087950192,
+    "top5": [
+     "pathlib.Path.exists",
+     "isinstance",
+     "issubclass",
+     "signal.default_int_handler",
+     "enum.EnumCheck"
+    ]
+   },
+   {
+    "id": "t19",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.15350000103353523,
+    "top5": [
+     "decimal.Decimal.scaleb",
+     "decimal.Decimal.rotate",
+     "decimal.Decimal.shift",
+     "iter",
+     "decimal.Decimal.next_toward"
+    ]
+   },
+   {
+    "id": "t20",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.20958300228812732,
+    "top5": [
+     "datetime.date.fromisoformat",
+     "datetime.datetime.date",
+     "datetime.date.isoformat",
+     "datetime.date.fromisocalendar",
+     "datetime.date.fromordinal"
+    ]
+   },
+   {
+    "id": "t21",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 0.1287080012843944,
+    "top5": [
+     "calendar.monthrange",
+     "calendar.Calendar.monthdayscalendar",
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.Calendar.itermonthdays",
+     "calendar.Calendar.itermonthdays2"
+    ]
+   },
+   {
+    "id": "t22",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.10437499804538675,
+    "top5": [
+     "delattr",
+     "logging.LoggerAdapter.process",
+     "zipfile",
+     "asyncio.Future.done",
+     "asyncio.Future.add_done_callback"
+    ]
+   },
+   {
+    "id": "t23",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.14808299965807237,
+    "top5": [
+     "unittest.mock.AsyncMock",
+     "uuid.getnode",
+     "asyncio.Runner",
+     "threading.RLock",
+     "asyncio.Queue.put_nowait"
+    ]
+   },
+   {
+    "id": "t24",
+    "type": "paraphrase",
+    "rank": 2,
+    "ms": 0.11362499935785308,
+    "top5": [
+     "contextlib.aclosing",
+     "asyncio.timeout",
+     "aiter",
+     "anext",
+     "pathlib.PurePath.relative_to"
+    ]
+   },
+   {
+    "id": "t25",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.14537500101141632,
+    "top5": [
+     "subprocess",
+     "threading.Timer.cancel",
+     "asyncio.FastChildWatcher",
+     "threading.Timer",
+     "datetime"
+    ]
+   },
+   {
+    "id": "t26",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 0.19616699864855036,
+    "top5": [
+     "heapq.merge",
+     "collections.OrderedDict",
+     "pathlib.PurePath.joinpath",
+     "collections.OrderedDict.popitem",
+     "unittest.mock.seal"
+    ]
+   },
+   {
+    "id": "t27",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.16770900037954561,
+    "top5": [
+     "os.device_encoding",
+     "shlex.join",
+     "secrets.token_urlsafe",
+     "urllib.parse.quote_plus",
+     "logging.LogRecord.getMessage"
+    ]
+   },
+   {
+    "id": "t28",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.18737500067800283,
+    "top5": [
+     "typing.IO",
+     "statistics.NormalDist.overlap",
+     "open",
+     "pathlib.Path.read_text",
+     "print"
+    ]
+   },
+   {
+    "id": "t29",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.1955840016307775,
+    "top5": [
+     "decimal.Decimal.copy_abs",
+     "logging.getHandlerNames",
+     "logging.getLogRecordFactory",
+     "logging.LogRecord.getMessage",
+     "decimal.Decimal.copy_negate"
+    ]
+   },
+   {
+    "id": "t30",
+    "type": "paraphrase",
+    "rank": 9,
+    "ms": 0.13933300215285271,
+    "top5": [
+     "zipfile.PyZipFile.writepy",
+     "zipfile.PyZipFile",
+     "zipfile.ZipFile.testzip",
+     "functools",
+     "contextlib.ExitStack"
+    ]
+   },
+   {
+    "id": "t31",
+    "type": "paraphrase",
+    "rank": 9,
+    "ms": 0.12449999849195592,
+    "top5": [
+     "typing.ParamSpec",
+     "calendar.Calendar.yeardayscalendar",
+     "calendar.Calendar.yeardays2calendar",
+     "bytes.fromhex",
+     "bytearray.fromhex"
+    ]
+   },
+   {
+    "id": "t32",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.19708299805643037,
+    "top5": [
+     "itertools.dropwhile",
+     "sorted",
+     "math.perm",
+     "inspect.currentframe",
+     "math.comb"
+    ]
+   },
+   {
+    "id": "t33",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.1548750005895272,
+    "top5": [
+     "configparser.RawConfigParser.read_dict",
+     "logging.makeLogRecord",
+     "weakref.WeakKeyDictionary.keyrefs",
+     "dict",
+     "dict.fromkeys"
+    ]
+   },
+   {
+    "id": "t34",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.19183300173608586,
+    "top5": [
+     "inspect.getouterframes",
+     "inspect.getinnerframes",
+     "os.writev",
+     "os.readv",
+     "asyncio.get_running_loop"
+    ]
+   },
+   {
+    "id": "t35",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.1543750004202593,
+    "top5": [
+     "contextlib.contextmanager",
+     "contextlib.asynccontextmanager",
+     "random.Random.getstate",
+     "pow",
+     "inspect.formatargvalues"
+    ]
+   },
+   {
+    "id": "t36",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.15050000001792796,
+    "top5": [
+     "logging.setLogRecordFactory",
+     "logging.getLogRecordFactory",
+     "logging.LogRecord.getMessage",
+     "logging.Handler.emit",
+     "logging.makeLogRecord"
+    ]
+   },
+   {
+    "id": "t37",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.18383399947197177,
+    "top5": [
+     "contextlib.redirect_stderr",
+     "inspect.ismethoddescriptor",
+     "os.lockf",
+     "os.access",
+     "complex"
+    ]
+   },
+   {
+    "id": "t38",
+    "type": "paraphrase",
+    "rank": 4,
+    "ms": 0.09908399806590751,
+    "top5": [
+     "inspect.getfile",
+     "csv",
+     "logging.Formatter.format",
+     "csv.Sniffer",
+     "logging.Formatter.usesTime"
+    ]
+   },
+   {
+    "id": "t39",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.13754199972026981,
+    "top5": [
+     "os.link",
+     "asyncio.Barrier.reset",
+     "threading.Barrier.reset",
+     "getpass",
+     "getpass.getuser"
+    ]
+   },
+   {
+    "id": "t40",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 0.1782910003385041,
+    "top5": [
+     "textwrap.shorten",
+     "textwrap.TextWrapper.wrap",
+     "os.path.splitext",
+     "textwrap.wrap",
+     "traceback.StackSummary.format"
+    ]
+   }
+  ],
+  "dense": [
+   {
+    "id": "t01",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 240.0727909989655,
+    "top5": [
+     "os.makedirs",
+     "pathlib.Path.mkdir",
+     "os.mkdir",
+     "os.makedev",
+     "pathlib.Path.touch"
+    ]
+   },
+   {
+    "id": "t02",
+    "type": "keyword",
+    "rank": 3,
+    "ms": 30.434291002165992,
+    "top5": [
+     "subprocess.CalledProcessError",
+     "subprocess.CompletedProcess",
+     "subprocess.run",
+     "subprocess",
+     "subprocess.getoutput"
+    ]
+   },
+   {
+    "id": "t03",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 25.09316699797637,
+    "top5": [
+     "shutil.copy2",
+     "shutil.copyfile",
+     "shutil.copy",
+     "shutil.copytree",
+     "shutil.copystat"
+    ]
+   },
+   {
+    "id": "t04",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 30.058500000450294,
+    "top5": [
+     "math.isclose",
+     "abs",
+     "re.sub",
+     "base64.urlsafe_b64decode",
+     "issubclass"
+    ]
+   },
+   {
+    "id": "t05",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 25.707249998959014,
+    "top5": [
+     "asyncio.gather",
+     "asyncio.BaseEventLoop.get_exception_handler",
+     "asyncio.Future.exception",
+     "asyncio.DatagramProtocol.error_received",
+     "asyncio.Barrier.reset"
+    ]
+   },
+   {
+    "id": "t06",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 23.116708001907682,
+    "top5": [
+     "logging.basicConfig",
+     "logging.exception",
+     "logging.log",
+     "logging.error",
+     "logging.debug"
+    ]
+   },
+   {
+    "id": "t07",
+    "type": "keyword",
+    "rank": 3,
+    "ms": 21.76904100269894,
+    "top5": [
+     "typing.dataclass_transform",
+     "dataclasses.make_dataclass",
+     "dataclasses.dataclass",
+     "dataclasses.replace",
+     "frozenset"
+    ]
+   },
+   {
+    "id": "t08",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 21.956166998279514,
+    "top5": [
+     "pathlib.PurePath.with_suffix",
+     "pathlib.PurePath.with_name",
+     "pathlib.PurePath.with_stem",
+     "pathlib.PurePath.with_segments",
+     "str.endswith"
+    ]
+   },
+   {
+    "id": "t09",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 24.012208999920404,
+    "top5": [
+     "statistics.quantiles",
+     "statistics.NormalDist.quantiles",
+     "statistics.pvariance",
+     "statistics.pstdev",
+     "decimal.Decimal.quantize"
+    ]
+   },
+   {
+    "id": "t10",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 23.21779200065066,
+    "top5": [
+     "pathlib.Path.unlink",
+     "os.unlink",
+     "os.remove",
+     "os.readlink",
+     "pathlib.Path.rmdir"
+    ]
+   },
+   {
+    "id": "t11",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 26.69212500040885,
+    "top5": [
+     "fractions.Fraction.limit_denominator",
+     "sqlite3.Connection.setlimit",
+     "asyncio.LimitOverrunError",
+     "asyncio.StreamReader.readuntil",
+     "sqlite3.Connection.getlimit"
+    ]
+   },
+   {
+    "id": "t12",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 29.66954200019245,
+    "top5": [
+     "collections.OrderedDict.move_to_end",
+     "collections.OrderedDict.fromkeys",
+     "collections.OrderedDict.popitem",
+     "collections.OrderedDict",
+     "shutil.move"
+    ]
+   },
+   {
+    "id": "t13",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 23.898542000097223,
+    "top5": [
+     "subprocess.check_output",
+     "subprocess.check_call",
+     "subprocess.getstatusoutput",
+     "subprocess.CalledProcessError",
+     "subprocess.CompletedProcess.check_returncode"
+    ]
+   },
+   {
+    "id": "t14",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 26.988125002390007,
+    "top5": [
+     "html.escape",
+     "urllib.parse.quote_plus",
+     "urllib.parse.quote",
+     "csv",
+     "urllib.parse.urlencode"
+    ]
+   },
+   {
+    "id": "t15",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 1073.8815830009116,
+    "top5": [
+     "hmac.compare_digest",
+     "secrets",
+     "secrets.token_bytes",
+     "secrets.token_hex",
+     "secrets.token_urlsafe"
+    ]
+   },
+   {
+    "id": "t16",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 26.783958997839363,
+    "top5": [
+     "threading.excepthook",
+     "shutil.rmtree",
+     "typing.assert_never",
+     "threading.ExceptHookArgs",
+     "asyncio.shield"
+    ]
+   },
+   {
+    "id": "t17",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 24.354916997253895,
+    "top5": [
+     "shutil.disk_usage",
+     "gzip.GzipFile.read",
+     "traceback.print_tb",
+     "shutil.get_terminal_size",
+     "os.lseek"
+    ]
+   },
+   {
+    "id": "t18",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 27.87058300236822,
+    "top5": [
+     "os.spawnlpe",
+     "configparser.RawConfigParser.has_option",
+     "os.spawnvpe",
+     "os.spawnve",
+     "inspect.getcoroutinestate"
+    ]
+   },
+   {
+    "id": "t19",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 23.58254199862131,
+    "top5": [
+     "difflib.SequenceMatcher.get_matching_blocks",
+     "decimal.Decimal.next_toward",
+     "difflib.SequenceMatcher",
+     "math.dist",
+     "math.remainder"
+    ]
+   },
+   {
+    "id": "t20",
+    "type": "paraphrase",
+    "rank": 6,
+    "ms": 24.0637089991651,
+    "top5": [
+     "datetime.date.fromisoformat",
+     "datetime.date.isoformat",
+     "calendar.TextCalendar.formatyear",
+     "datetime.datetime.date",
+     "calendar.TextCalendar.formatmonth"
+    ]
+   },
+   {
+    "id": "t21",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 26.48741599841742,
+    "top5": [
+     "calendar.monthrange",
+     "calendar.Calendar.monthdayscalendar",
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.Calendar.monthdays2calendar",
+     "calendar.Calendar.itermonthdays"
+    ]
+   },
+   {
+    "id": "t22",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 23.873583999375114,
+    "top5": [
+     "weakref.finalize.detach",
+     "tempfile.NamedTemporaryFile",
+     "os.path.splitroot",
+     "asyncio.Task.uncancel",
+     "tempfile.mkstemp"
+    ]
+   },
+   {
+    "id": "t23",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 23.090667000360554,
+    "top5": [
+     "asyncio.Event.wait",
+     "asyncio.Condition.wait",
+     "asyncio.FastChildWatcher",
+     "asyncio.Queue.join",
+     "asyncio.timeout"
+    ]
+   },
+   {
+    "id": "t24",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 22.62966700072866,
+    "top5": [
+     "asyncio.timeout",
+     "asyncio.Timeout",
+     "asyncio.AbstractEventLoop.stop",
+     "asyncio.BaseEventLoop.stop",
+     "asyncio.Condition.wait"
+    ]
+   },
+   {
+    "id": "t25",
+    "type": "paraphrase",
+    "rank": 4,
+    "ms": 26.243457999953534,
+    "top5": [
+     "asyncio.FastChildWatcher",
+     "threading.Timer",
+     "asyncio.TimerHandle.when",
+     "time.perf_counter_ns",
+     "time.perf_counter"
+    ]
+   },
+   {
+    "id": "t26",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 26.37979100109078,
+    "top5": [
+     "heapq.merge",
+     "print",
+     "asyncio.StreamReader.readuntil",
+     "asyncio.StreamReader.readline",
+     "tempfile.SpooledTemporaryFile.writelines"
+    ]
+   },
+   {
+    "id": "t27",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 24.2776250015595,
+    "top5": [
+     "urllib.parse.quote",
+     "urllib.parse.quote_plus",
+     "json.dump",
+     "secrets.token_urlsafe",
+     "json.dumps"
+    ]
+   },
+   {
+    "id": "t28",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 25.10608400189085,
+    "top5": [
+     "difflib.Differ",
+     "difflib.Differ.compare",
+     "difflib.HtmlDiff.make_file",
+     "difflib.restore",
+     "difflib.HtmlDiff"
+    ]
+   },
+   {
+    "id": "t29",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 26.14825000273413,
+    "top5": [
+     "bytearray.replace",
+     "hmac.HMAC.copy",
+     "bytearray.swapcase",
+     "inspect.Signature.replace",
+     "copy.deepcopy"
+    ]
+   },
+   {
+    "id": "t30",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 26.158958000451094,
+    "top5": [
+     "zipfile.PyZipFile.writepy",
+     "bytearray.find",
+     "zipfile.PyZipFile",
+     "zipfile.ZipFile.extractall",
+     "str.find"
+    ]
+   },
+   {
+    "id": "t31",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 29.09291700052563,
+    "top5": [
+     "collections.Counter.subtract",
+     "collections.UserList.pop",
+     "collections.Counter.update",
+     "list.pop",
+     "decimal.Decimal.next_toward"
+    ]
+   },
+   {
+    "id": "t32",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 26.886792002187576,
+    "top5": [
+     "random.Random.choices",
+     "random.Random.sample",
+     "list.sort",
+     "random.Random.randrange",
+     "re.Match.groups"
+    ]
+   },
+   {
+    "id": "t33",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 30.703708001965424,
+    "top5": [
+     "dict",
+     "dict.fromkeys",
+     "weakref.WeakKeyDictionary.update",
+     "dict.update",
+     "weakref.WeakKeyDictionary.popitem"
+    ]
+   },
+   {
+    "id": "t34",
+    "type": "paraphrase",
+    "rank": 3,
+    "ms": 28.508125000371365,
+    "top5": [
+     "list.index",
+     "itertools.count",
+     "itertools.accumulate",
+     "traceback.extract_stack",
+     "list.pop"
+    ]
+   },
+   {
+    "id": "t35",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 38.28462500314345,
+    "top5": [
+     "asyncio.BaseEventLoop.call_later",
+     "asyncio.BaseEventLoop.run_until_complete",
+     "asyncio.BaseEventLoop.call_soon",
+     "itertools.zip_longest",
+     "inspect.getcallargs"
+    ]
+   },
+   {
+    "id": "t36",
+    "type": "paraphrase",
+    "rank": 2,
+    "ms": 30.84304200092447,
+    "top5": [
+     "logging.error",
+     "logging.exception",
+     "logging.Logger.error",
+     "logging.Handler.handleError",
+     "logging.StreamHandler.emit"
+    ]
+   },
+   {
+    "id": "t37",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 30.831125000986503,
+    "top5": [
+     "unittest.mock.patch",
+     "unittest.mock.MagicMock.reset_mock",
+     "unittest.mock.create_autospec",
+     "unittest.mock.Mock",
+     "unittest.mock.seal"
+    ]
+   },
+   {
+    "id": "t38",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 35.64075000031153,
+    "top5": [
+     "bytearray.translate",
+     "math.ldexp",
+     "csv",
+     "traceback.extract_stack",
+     "configparser.RawConfigParser.write"
+    ]
+   },
+   {
+    "id": "t39",
+    "type": "paraphrase",
+    "rank": 3,
+    "ms": 38.822750000690576,
+    "top5": [
+     "getpass.getpass",
+     "threading.Barrier.reset",
+     "secrets.token_urlsafe",
+     "zipfile.ZipFile.setpassword",
+     "urllib.request.HTTPPasswordMgr.reduce_uri"
+    ]
+   },
+   {
+    "id": "t40",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 35.10666600050172,
+    "top5": [
+     "textwrap.shorten",
+     "textwrap.dedent",
+     "textwrap.fill",
+     "textwrap.TextWrapper",
+     "textwrap.indent"
+    ]
+   }
+  ],
+  "hybrid": [
+   {
+    "id": "t01",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 40.95774999950663,
+    "top5": [
+     "os.makedirs",
+     "pathlib.Path.mkdir",
+     "pathlib.Path.touch",
+     "os.access",
+     "os.walk"
+    ]
+   },
+   {
+    "id": "t02",
+    "type": "keyword",
+    "rank": 7,
+    "ms": 42.39012499965611,
+    "top5": [
+     "subprocess.CalledProcessError",
+     "subprocess.CompletedProcess",
+     "subprocess.getoutput",
+     "subprocess.call",
+     "subprocess.check_call"
+    ]
+   },
+   {
+    "id": "t03",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 50.35358399982215,
+    "top5": [
+     "shutil.copy2",
+     "shutil.copyfile",
+     "shutil.copy",
+     "shutil.copytree",
+     "shutil.copyfileobj"
+    ]
+   },
+   {
+    "id": "t04",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 41.715458002727246,
+    "top5": [
+     "math.isclose",
+     "abs",
+     "decimal.Decimal.copy_abs",
+     "typing.SupportsAbs",
+     "math.ceil"
+    ]
+   },
+   {
+    "id": "t05",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 39.39129100035643,
+    "top5": [
+     "asyncio.gather",
+     "asyncio.Event.wait",
+     "asyncio.Event.clear",
+     "asyncio.Event.set",
+     "asyncio.Event"
+    ]
+   },
+   {
+    "id": "t06",
+    "type": "keyword",
+    "rank": 4,
+    "ms": 66.658332998486,
+    "top5": [
+     "logging.critical",
+     "logging.debug",
+     "logging.error",
+     "logging.basicConfig",
+     "logging.exception"
+    ]
+   },
+   {
+    "id": "t07",
+    "type": "keyword",
+    "rank": 4,
+    "ms": 47.50404199876357,
+    "top5": [
+     "typing.dataclass_transform",
+     "dataclasses.make_dataclass",
+     "dataclasses.replace",
+     "dataclasses.dataclass",
+     "dataclasses.field"
+    ]
+   },
+   {
+    "id": "t08",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 47.922791996825254,
+    "top5": [
+     "pathlib.PurePath.with_suffix",
+     "str.endswith",
+     "shutil.which",
+     "bytearray.endswith",
+     "os.path.normcase"
+    ]
+   },
+   {
+    "id": "t09",
+    "type": "keyword",
+    "rank": 2,
+    "ms": 54.13845899965963,
+    "top5": [
+     "statistics.NormalDist.quantiles",
+     "statistics.quantiles",
+     "statistics.pstdev",
+     "statistics.mean",
+     "statistics.NormalDist.samples"
+    ]
+   },
+   {
+    "id": "t10",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 57.75783299759496,
+    "top5": [
+     "pathlib.Path.unlink",
+     "os.remove",
+     "os.unlink",
+     "os.utime",
+     "os.chown"
+    ]
+   },
+   {
+    "id": "t11",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 162.5971670000581,
+    "top5": [
+     "fractions.Fraction.limit_denominator",
+     "sqlite3.Connection.setlimit",
+     "asyncio.LimitOverrunError",
+     "csv.field_size_limit",
+     "traceback.extract_stack"
+    ]
+   },
+   {
+    "id": "t12",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 73.83591700272518,
+    "top5": [
+     "collections.OrderedDict.move_to_end",
+     "collections.OrderedDict.fromkeys",
+     "collections.OrderedDict",
+     "collections.OrderedDict.popitem",
+     "collections.OrderedDict.clear"
+    ]
+   },
+   {
+    "id": "t13",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 54.53083399697789,
+    "top5": [
+     "subprocess.check_output",
+     "subprocess.check_call",
+     "subprocess.CalledProcessError",
+     "subprocess.CompletedProcess.check_returncode",
+     "subprocess.getstatusoutput"
+    ]
+   },
+   {
+    "id": "t14",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 44.38425000262214,
+    "top5": [
+     "html.escape",
+     "urllib.parse.quote_plus",
+     "csv",
+     "urllib.parse.quote",
+     "urllib.parse.quote_from_bytes"
+    ]
+   },
+   {
+    "id": "t15",
+    "type": "paraphrase",
+    "rank": 2,
+    "ms": 44.672791998891626,
+    "top5": [
+     "secrets",
+     "hmac.compare_digest",
+     "decimal.Decimal.compare_total",
+     "decimal.Decimal.compare_total_mag",
+     "difflib.Differ.compare"
+    ]
+   },
+   {
+    "id": "t16",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 43.02020799877937,
+    "top5": [
+     "asyncio.shield",
+     "threading.ExceptHookArgs",
+     "shutil.rmtree",
+     "shutil.ignore_patterns",
+     "shutil.copytree"
+    ]
+   },
+   {
+    "id": "t17",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 42.39324999798555,
+    "top5": [
+     "shutil.disk_usage",
+     "os.path.splitdrive",
+     "str.ljust",
+     "socket.CMSG_SPACE",
+     "configparser.RawConfigParser.write"
+    ]
+   },
+   {
+    "id": "t18",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 43.40616699846578,
+    "top5": [
+     "asyncio.AbstractChildWatcher.is_active",
+     "pathlib.Path.exists",
+     "subprocess.Popen.poll",
+     "configparser.RawConfigParser.has_option",
+     "asyncio.AbstractEventLoop.is_running"
+    ]
+   },
+   {
+    "id": "t19",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 36.24975000275299,
+    "top5": [
+     "decimal.Decimal.next_toward",
+     "difflib.SequenceMatcher.set_seq2",
+     "difflib.SequenceMatcher.set_seq1",
+     "difflib.SequenceMatcher.find_longest_match",
+     "iter"
+    ]
+   },
+   {
+    "id": "t20",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 41.47520900005475,
+    "top5": [
+     "datetime.date.fromisoformat",
+     "datetime.date.isoformat",
+     "datetime.datetime.date",
+     "datetime.date.fromisocalendar",
+     "datetime.date.fromtimestamp"
+    ]
+   },
+   {
+    "id": "t21",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 40.602541997941444,
+    "top5": [
+     "calendar.monthrange",
+     "calendar.Calendar.monthdayscalendar",
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.Calendar.itermonthdays",
+     "calendar.Calendar.monthdays2calendar"
+    ]
+   },
+   {
+    "id": "t22",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 38.39375000097789,
+    "top5": [
+     "asyncio.Future.remove_done_callback",
+     "tempfile.mkdtemp",
+     "tempfile.mkstemp",
+     "asyncio.BaseEventLoop.run_until_complete",
+     "shutil.move"
+    ]
+   },
+   {
+    "id": "t23",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 41.25991700129816,
+    "top5": [
+     "contextlib.AsyncExitStack.push_async_callback",
+     "asyncio.Runner",
+     "asyncio.Queue.put_nowait",
+     "threading.Semaphore.acquire",
+     "asyncio.run"
+    ]
+   },
+   {
+    "id": "t24",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 32.24716700060526,
+    "top5": [
+     "asyncio.timeout",
+     "asyncio.timeout_at",
+     "anext",
+     "contextlib.AsyncExitStack",
+     "asyncio.Condition.notify"
+    ]
+   },
+   {
+    "id": "t25",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 37.521916998230154,
+    "top5": [
+     "asyncio.FastChildWatcher",
+     "threading.Timer",
+     "asyncio.TimerHandle.when",
+     "asyncio.TimerHandle",
+     "queue.Queue.empty"
+    ]
+   },
+   {
+    "id": "t26",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 31.78891700008535,
+    "top5": [
+     "heapq.merge",
+     "asyncio.StreamReader.readline",
+     "bisect.insort",
+     "memoryview.tobytes",
+     "asyncio.StreamReader.read"
+    ]
+   },
+   {
+    "id": "t27",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 31.514708000031533,
+    "top5": [
+     "urllib.parse.quote_plus",
+     "secrets.token_urlsafe",
+     "urllib.parse.quote",
+     "os.device_encoding",
+     "uuid.UUID"
+    ]
+   },
+   {
+    "id": "t28",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 31.32220899715321,
+    "top5": [
+     "difflib.Differ",
+     "difflib.Differ.compare",
+     "difflib.HtmlDiff.make_file",
+     "difflib",
+     "difflib.HtmlDiff.make_table"
+    ]
+   },
+   {
+    "id": "t29",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 33.15787500105216,
+    "top5": [
+     "decimal.Decimal.copy_abs",
+     "decimal.Decimal.copy_sign",
+     "decimal.Decimal.copy_negate",
+     "logging.Handler.handle",
+     "frozenset"
+    ]
+   },
+   {
+    "id": "t30",
+    "type": "paraphrase",
+    "rank": 6,
+    "ms": 30.9640000014042,
+    "top5": [
+     "zipfile.PyZipFile.writepy",
+     "zipfile.PyZipFile",
+     "zipfile.ZipFile.testzip",
+     "zipfile.ZipFile.close",
+     "zipfile.ZipFile.extractall"
+    ]
+   },
+   {
+    "id": "t31",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 33.931541998754255,
+    "top5": [
+     "math.isclose",
+     "statistics",
+     "difflib",
+     "typing.ParamSpec",
+     "decimal.Decimal.next_toward"
+    ]
+   },
+   {
+    "id": "t32",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 41.05020800125203,
+    "top5": [
+     "sorted",
+     "math.comb",
+     "math.perm",
+     "re.Match.group",
+     "heapq"
+    ]
+   },
+   {
+    "id": "t33",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 38.72054200110142,
+    "top5": [
+     "dict",
+     "dict.fromkeys",
+     "weakref.WeakKeyDictionary.update",
+     "collections.OrderedDict.fromkeys",
+     "configparser.RawConfigParser.read_dict"
+    ]
+   },
+   {
+    "id": "t34",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 39.71912500128383,
+    "top5": [
+     "asyncio.get_running_loop",
+     "inspect.getinnerframes",
+     "traceback.extract_stack",
+     "decimal.Decimal.compare_total",
+     "traceback.StackSummary.format"
+    ]
+   },
+   {
+    "id": "t35",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 40.177124999900116,
+    "top5": [
+     "inspect.getcallargs",
+     "asyncio.BaseEventLoop.call_later",
+     "inspect.BoundArguments",
+     "inspect.formatargvalues",
+     "functools.reduce"
+    ]
+   },
+   {
+    "id": "t36",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 39.496375000453554,
+    "top5": [
+     "inspect.trace",
+     "logging.Handler.handleError",
+     "traceback.print_exception",
+     "logging.error",
+     "traceback.print_stack"
+    ]
+   },
+   {
+    "id": "t37",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 35.541625002224464,
+    "top5": [
+     "unittest.mock.patch",
+     "inspect.ismethoddescriptor",
+     "unittest.mock.Mock",
+     "unittest.mock.AsyncMock",
+     "inspect.isgenerator"
+    ]
+   },
+   {
+    "id": "t38",
+    "type": "paraphrase",
+    "rank": 4,
+    "ms": 39.60762499991688,
+    "top5": [
+     "os.sendfile",
+     "bytes.split",
+     "csv",
+     "csv.Sniffer",
+     "logging.Formatter.usesTime"
+    ]
+   },
+   {
+    "id": "t39",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 40.63045799921383,
+    "top5": [
+     "threading.Barrier.reset",
+     "asyncio.Barrier.reset",
+     "getpass.getpass",
+     "zipfile.ZipFile.setpassword",
+     "getpass"
+    ]
+   },
+   {
+    "id": "t40",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 33.988915998634184,
+    "top5": [
+     "textwrap.shorten",
+     "textwrap.TextWrapper.wrap",
+     "textwrap.wrap",
+     "textwrap.TextWrapper",
+     "traceback.StackSummary.format"
+    ]
+   }
+  ]
+ },
+ "answers": {
+  "bm25_plain": [
+   {
+    "id": "t01",
+    "type": "keyword",
+    "question": "What does the exist_ok argument of os.makedirs do?",
+    "label": "correct",
+    "answer": "The exist_ok argument in os.makedirs determines whether to raise an exception if the target directory already exists. If exist_ok is False (the default), it raises an OSError when the directory already exists. If exist and the directory exists, it does not raise an exception.",
+    "citations": [
+     "os.makedirs"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.makedirs",
+     "pathlib.Path.mkdir",
+     "pathlib.Path.touch",
+     "os.execl",
+     "sqlite3.Blob.seek"
+    ],
+    "seconds": 25.28
+   },
+   {
+    "id": "t02",
+    "type": "keyword",
+    "question": "What does subprocess.run return?",
+    "label": "missed_but_named_it",
+    "answer": "subprocess.CompletedProcess",
+    "citations": [
+     "subprocess.CompletedProcess"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "subprocess.call",
+     "subprocess.check_call",
+     "subprocess.CompletedProcess",
+     "subprocess.CalledProcessError",
+     "subprocess.getoutput"
+    ],
+    "seconds": 12.5
+   },
+   {
+    "id": "t03",
+    "type": "keyword",
+    "question": "What does shutil.copy2 copy besides the file data?",
+    "label": "correct",
+    "answer": "shutil.copy2 copies metadata, as it uses copystat() to copy metadata along with the file data.",
+    "citations": [
+     "shutil.copy2"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "shutil.copy2",
+     "shutil.copyfileobj",
+     "shutil.copy",
+     "shutil.copyfile",
+     "shutil.move"
+    ],
+    "seconds": 23.26
+   },
+   {
+    "id": "t04",
+    "type": "keyword",
+    "question": "What are rel_tol and abs_tol in math.isclose?",
+    "label": "correct",
+    "answer": "rel_tol is the maximum relative tolerance (difference relative to the magnitude of the input values) and abs_tol is the maximum absolute tolerance (difference regardless of magnitude).",
+    "citations": [
+     "math.isclose"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "math.isclose",
+     "math.log",
+     "math.acosh",
+     "math.asinh",
+     "math.atanh"
+    ],
+    "seconds": 19.57
+   },
+   {
+    "id": "t05",
+    "type": "keyword",
+    "question": "What does the return_exceptions flag change in asyncio.gather?",
+    "label": "correct",
+    "answer": "The return_exceptions flag in asyncio.gather determines whether exceptions raised by awaitables are propagated to the caller or returned as exceptions. When return_exceptions is False (the default), exceptions from any awaitable will propagate to the caller and cancel any remaining awaitables. When return_exceptions is True, exceptions are returned as results instead of propagating.",
+    "citations": [
+     "asyncio.gather"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.gather",
+     "signal.siginterrupt",
+     "asyncio.Event.wait",
+     "asyncio.Event.clear",
+     "asyncio.Event"
+    ],
+    "seconds": 37.38
+   },
+   {
+    "id": "t06",
+    "type": "keyword",
+    "question": "What happens when I call logging.basicConfig a second time?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "logging.critical",
+     "logging.debug",
+     "logging.error",
+     "logging.info",
+     "logging.warning"
+    ],
+    "seconds": 16.75
+   },
+   {
+    "id": "t07",
+    "type": "keyword",
+    "question": "What does the frozen option of dataclasses.dataclass do?",
+    "label": "missed_but_named_it",
+    "answer": "The frozen option in dataclasses.dataclass makes the dataclass immutable, meaning instances cannot be modified after creation. This is especially useful for creating objects that should not change once initialized.",
+    "citations": [
+     "dataclasses.replace"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "dataclasses.is_dataclass",
+     "dataclasses.replace",
+     "dataclasses.fields",
+     "dataclasses.make_dataclass",
+     "dataclasses.field"
+    ],
+    "seconds": 31.18
+   },
+   {
+    "id": "t08",
+    "type": "keyword",
+    "question": "What does Path.with_suffix do if the path has no suffix?",
+    "label": "correct",
+    "answer": "It adds the given suffix to the path.",
+    "citations": [
+     "pathlib.PurePath.with_suffix"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.PurePath.with_suffix",
+     "shutil.which",
+     "pathlib.Path.absolute",
+     "os.pathconf",
+     "os.path.normcase"
+    ],
+    "seconds": 14.49
+   },
+   {
+    "id": "t09",
+    "type": "keyword",
+    "question": "What does statistics.quantiles return for n=4?",
+    "label": "correct",
+    "answer": "A list of 3 cut points that divide the data into 4 equal probability intervals (quartiles).",
+    "citations": [
+     "statistics.quantiles"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "statistics.NormalDist.quantiles",
+     "statistics.quantiles",
+     "statistics.NormalDist.samples",
+     "difflib.Differ",
+     "difflib.context_diff"
+    ],
+    "seconds": 29.84
+   },
+   {
+    "id": "t10",
+    "type": "keyword",
+    "question": "What should I use instead of Path.unlink when the path is a directory?",
+    "label": "correct",
+    "answer": "Use pathlib.Path.rmdir()",
+    "citations": [
+     "pathlib.Path.unlink"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.Path.unlink",
+     "os.remove",
+     "os.unlink",
+     "os.utime",
+     "os.stat"
+    ],
+    "seconds": 19.37
+   },
+   {
+    "id": "t11",
+    "type": "keyword",
+    "question": "What does the function limit_denominator do?",
+    "label": "correct",
+    "answer": "The limit_denominator function returns the closest Fraction to self with denominator at most max_denominator. It is used to find a simplified fraction approximation for a given floating-point number or fraction.",
+    "citations": [
+     "fractions.Fraction.limit_denominator"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "fractions.Fraction.limit_denominator",
+     "functools.cmp_to_key",
+     "functools.singledispatch",
+     "itertools.filterfalse",
+     "functools.update_wrapper"
+    ],
+    "seconds": 20.27
+   },
+   {
+    "id": "t12",
+    "type": "keyword",
+    "question": "What does move_to_end do in an OrderedDict?",
+    "label": "correct",
+    "answer": "Move an existing element to the end (or beginning if last is false).",
+    "citations": [
+     "collections.OrderedDict.move_to_end"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "collections.OrderedDict.move_to_end",
+     "collections.OrderedDict",
+     "collections.OrderedDict.clear",
+     "collections.OrderedDict.fromkeys",
+     "collections.OrderedDict.popitem"
+    ],
+    "seconds": 9.57
+   },
+   {
+    "id": "t13",
+    "type": "keyword",
+    "question": "What does check_output do when the command exits with a non-zero code?",
+    "label": "correct",
+    "answer": "check_output raises a CalledProcessError if the exit code is non-zero.",
+    "citations": [
+     "subprocess.check_output"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "subprocess.check_call",
+     "subprocess.CompletedProcess.check_returncode",
+     "subprocess.check_output",
+     "subprocess",
+     "subprocess.run"
+    ],
+    "seconds": 21.2
+   },
+   {
+    "id": "t14",
+    "type": "keyword",
+    "question": "What is html.escape for and what does its quote flag do?",
+    "label": "correct",
+    "answer": "The html.escape function replaces special characters like \"\", \", and > with HTML-safe sequences. The quote flag, when set to True (the default), also translates double and single quote characters to HTML-safe sequences.",
+    "citations": [
+     "html.escape"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "html.escape",
+     "urllib.parse.quote_plus",
+     "html",
+     "html.unescape",
+     "shlex.quote"
+    ],
+    "seconds": 17.01
+   },
+   {
+    "id": "t15",
+    "type": "paraphrase",
+    "question": "Which function lets me compare two secret tokens without leaking information through how long it takes?",
+    "label": "missed_and_guessed",
+    "answer": "The `secrets` module provides cryptographically strong pseudo-random numbers suitable for managing secrets, which can be used to generate secure tokens. However, the question asks about comparing two secret tokens without leaking information through timing, which is not directly addressed by the `secrets` module. The `secrets` module is for generating secrets, not comparing them. The correct approach for comparing tokens without timing leaks would involve using a secure comparison function, but none of the provided passages mention such a function. The answer is not directly covered by the given passages.",
+    "citations": [
+     "secrets"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "secrets",
+     "difflib.Differ.compare",
+     "hash",
+     "functools.cmp_to_key",
+     "decimal.Decimal.compare_total"
+    ],
+    "seconds": 32.79
+   },
+   {
+    "id": "t16",
+    "type": "paraphrase",
+    "question": "How can I ignore a particular error without writing try and except?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.shield",
+     "open",
+     "warnings.warn_explicit",
+     "json.JSONEncoder.default",
+     "zipfile.LargeZipFile"
+    ],
+    "seconds": 13.54
+   },
+   {
+    "id": "t17",
+    "type": "paraphrase",
+    "question": "How do I find out how much free space is left on my drive?",
+    "label": "correct",
+    "answer": "Use the `shutil.disk_usage` function to get the free space in bytes. The function returns a named tuple with 'free' attribute.",
+    "citations": [
+     "shutil.disk_usage"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "shutil.disk_usage",
+     "str.ljust",
+     "os.path.splitdrive",
+     "ImportError",
+     "pathlib.PurePath.is_absolute"
+    ],
+    "seconds": 10.78
+   },
+   {
+    "id": "t18",
+    "type": "paraphrase",
+    "question": "How do I check whether a program such as git is installed and where it lives?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.Path.exists",
+     "signal.default_int_handler",
+     "isinstance",
+     "issubclass",
+     "asyncio.AbstractChildWatcher.is_active"
+    ],
+    "seconds": 7.1
+   },
+   {
+    "id": "t19",
+    "type": "paraphrase",
+    "question": "Give me neighbouring pairs from a sequence, like first and second, then second and third.",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "decimal.Decimal.scaleb",
+     "decimal.Decimal.rotate",
+     "decimal.Decimal.shift",
+     "difflib.SequenceMatcher.set_seq1",
+     "difflib.SequenceMatcher.set_seq2"
+    ],
+    "seconds": 11.19
+   },
+   {
+    "id": "t20",
+    "type": "paraphrase",
+    "question": "How do I turn a date written as text into a date object using a format pattern?",
+    "label": "missed_but_named_it",
+    "answer": "Use datetime.datetime.strptime with a format pattern to parse the string into a date object.",
+    "citations": [
+     "datetime.date.fromisoformat"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "datetime.date.fromisoformat",
+     "datetime.datetime.date",
+     "datetime.date.isoformat",
+     "datetime.date.fromisocalendar",
+     "datetime.date.fromordinal"
+    ],
+    "seconds": 6.58
+   },
+   {
+    "id": "t21",
+    "type": "paraphrase",
+    "question": "What tells me how many days a given month has?",
+    "label": "correct",
+    "answer": "Use calendar.monthrange(year, month) to get the number of days in a month.",
+    "citations": [
+     "calendar.monthrange"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "calendar.monthrange",
+     "calendar.Calendar.monthdayscalendar",
+     "calendar.Calendar.itermonthdays",
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.Calendar.itermonthdays2"
+    ],
+    "seconds": 9.21
+   },
+   {
+    "id": "t22",
+    "type": "paraphrase",
+    "question": "I need a scratch folder that deletes itself when I am done.",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "delattr",
+     "logging.LoggerAdapter.process",
+     "asyncio.Future.done",
+     "zipfile",
+     "asyncio.Future.set_exception"
+    ],
+    "seconds": 7.15
+   },
+   {
+    "id": "t23",
+    "type": "paraphrase",
+    "question": "Run a slow blocking function without freezing my async program.",
+    "label": "missed_but_named_it",
+    "answer": "Use asyncio.to_thread() to run a slow blocking function without freezing the async program.",
+    "citations": [
+     "asyncio.Runner"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "unittest.mock.AsyncMock",
+     "uuid.getnode",
+     "asyncio.Runner",
+     "asyncio.Queue.put_nowait",
+     "threading.RLock"
+    ],
+    "seconds": 18.29
+   },
+   {
+    "id": "t24",
+    "type": "paraphrase",
+    "question": "Give up on an async operation if it takes too long.",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "contextlib.aclosing",
+     "typing.no_type_check_decorator",
+     "anext",
+     "unittest.mock.AsyncMock",
+     "struct"
+    ],
+    "seconds": 14.84
+   },
+   {
+    "id": "t25",
+    "type": "paraphrase",
+    "question": "Which timer should I use to measure how fast my code runs?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "subprocess",
+     "threading.Timer.cancel",
+     "threading.Timer",
+     "datetime",
+     "asyncio.FastChildWatcher"
+    ],
+    "seconds": 9.51
+   },
+   {
+    "id": "t26",
+    "type": "paraphrase",
+    "question": "Merge several files that are already in order into one ordered stream without loading them all.",
+    "label": "correct",
+    "answer": "Use heapq.merge() to merge sorted inputs into a single sorted output without loading all data into memory.",
+    "citations": [
+     "heapq.merge"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "heapq.merge",
+     "pathlib.PurePath.joinpath",
+     "unittest.mock.seal",
+     "sqlite3.Connection.enable_load_extension",
+     "bisect.bisect"
+    ],
+    "seconds": 18.29
+   },
+   {
+    "id": "t27",
+    "type": "paraphrase",
+    "question": "How do I make a user-supplied string safe to put in a terminal command?",
+    "label": "missed_and_guessed",
+    "answer": "Use urllib.parse.quote_plus() to safely encode a string for terminal commands. This function handles spaces and special characters appropriately for URL encoding, which is suitable for terminal commands.",
+    "citations": [
+     "urllib.parse.quote_plus"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "secrets.token_urlsafe",
+     "os.device_encoding",
+     "logging.LogRecord.getMessage",
+     "urllib.parse.quote_plus",
+     "argparse.ArgumentTypeError"
+    ],
+    "seconds": 12.71
+   },
+   {
+    "id": "t28",
+    "type": "paraphrase",
+    "question": "Show the differences between two versions of a text file like git does.",
+    "label": "missed_and_guessed",
+    "answer": "Use the `difflib.ndiff` function to show differences between two text files.",
+    "citations": [
+     "difflib"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "statistics.NormalDist.overlap",
+     "print",
+     "open",
+     "difflib",
+     "typing.IO"
+    ],
+    "seconds": 16.4
+   },
+   {
+    "id": "t29",
+    "type": "paraphrase",
+    "question": "Get a copy of an immutable record with one value changed.",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "logging.Handler.handle",
+     "bytes",
+     "logging.Filter.filter",
+     "tuple",
+     "decimal.Decimal.copy_abs"
+    ],
+    "seconds": 8.7
+   },
+   {
+    "id": "t30",
+    "type": "paraphrase",
+    "question": "How do I search all subfolders for files ending in .py?",
+    "label": "missed_and_guessed",
+    "answer": "Use `zipfile.PyZipFile` with the `writepy` method to search recursively for .py files in subfolders. The method will list all .py files in the directory and subdirectories recursively.",
+    "citations": [
+     "zipfile.PyZipFile.writepy"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "zipfile.PyZipFile.writepy",
+     "zipfile.ZipFile.testzip",
+     "functools",
+     "contextlib.ExitStack",
+     "re"
+    ],
+    "seconds": 15.35
+   },
+   {
+    "id": "t31",
+    "type": "paraphrase",
+    "question": "How do I measure whether two lists of numbers rise and fall together?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "calendar.Calendar.yeardayscalendar",
+     "typing.ParamSpec",
+     "bytes.fromhex",
+     "bytearray.fromhex",
+     "calendar.Calendar.yeardays2calendar"
+    ],
+    "seconds": 8.0
+   },
+   {
+    "id": "t32",
+    "type": "paraphrase",
+    "question": "Every possible pick of 3 items from a group where order does not matter.",
+    "label": "missed_and_guessed",
+    "answer": "Use math.comb(n, 3) to calculate the number of ways to choose 3 items from n items without repetition and without order.",
+    "citations": [
+     "math.perm",
+     "math.comb"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "itertools.dropwhile",
+     "math.perm",
+     "sorted",
+     "inspect.currentframe",
+     "math.comb"
+    ],
+    "seconds": 15.32
+   },
+   {
+    "id": "t33",
+    "type": "paraphrase",
+    "question": "Make a dictionary that starts missing keys with an empty list.",
+    "label": "missed_and_guessed",
+    "answer": "Use dict.fromkeys() with an empty list as the value. The function is dict.fromkeys.",
+    "citations": [
+     "dict.fromkeys"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "configparser.RawConfigParser.read_dict",
+     "inspect.BoundArguments.apply_defaults",
+     "dict.fromkeys",
+     "dict",
+     "logging.makeLogRecord"
+    ],
+    "seconds": 12.3
+   },
+   {
+    "id": "t34",
+    "type": "paraphrase",
+    "question": "Get the running total after each number in a list.",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "inspect.getouterframes",
+     "inspect.getinnerframes",
+     "os.writev",
+     "os.readv",
+     "asyncio.AbstractEventLoop.close"
+    ],
+    "seconds": 6.3
+   },
+   {
+    "id": "t35",
+    "type": "paraphrase",
+    "question": "Fill in some arguments of a function now and the rest later.",
+    "label": "missed_but_named_it",
+    "answer": "Use functools.partial to fill in some arguments of a function now and the rest later.",
+    "citations": [
+     "functools.wraps"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "random.Random.getstate",
+     "pow",
+     "functools.wraps",
+     "callable",
+     "textwrap.TextWrapper.fill"
+    ],
+    "seconds": 10.52
+   },
+   {
+    "id": "t36",
+    "type": "paraphrase",
+    "question": "Record an error together with its stack trace in my application log.",
+    "label": "missed_but_named_it",
+    "answer": "Use logging.exception() to record an error with its stack trace in the application log. This function automatically captures the exception and stack trace and logs it using the current logger.",
+    "citations": [
+     "logging.setLogRecordFactory",
+     "logging.getLogRecordFactory",
+     "traceback.print_exception"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "logging.setLogRecordFactory",
+     "logging.getLogRecordFactory",
+     "traceback.print_exception",
+     "logging.Handler.emit",
+     "inspect.trace"
+    ],
+    "seconds": 15.32
+   },
+   {
+    "id": "t37",
+    "type": "paraphrase",
+    "question": "Temporarily swap a real object for a fake one inside a unit test.",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "contextlib.redirect_stderr",
+     "os.access",
+     "inspect.ismethoddescriptor",
+     "complex",
+     "inspect.isgenerator"
+    ],
+    "seconds": 16.71
+   },
+   {
+    "id": "t38",
+    "type": "paraphrase",
+    "question": "Work out which delimiter a spreadsheet export uses.",
+    "label": "correct",
+    "answer": "Use csv.Sniffer() to determine the delimiter in a CSV file. The function returns a Dialect object that contains the delimiter information.",
+    "citations": [
+     "csv.Sniffer"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "inspect.getfile",
+     "csv",
+     "csv.Sniffer",
+     "contextlib.ContextDecorator",
+     "bytearray.split"
+    ],
+    "seconds": 22.68
+   },
+   {
+    "id": "t39",
+    "type": "paraphrase",
+    "question": "Generate an unguessable string for a password reset link.",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.link",
+     "asyncio.Barrier.reset",
+     "threading.Barrier.reset",
+     "getpass",
+     "getpass.getuser"
+    ],
+    "seconds": 13.16
+   },
+   {
+    "id": "t40",
+    "type": "paraphrase",
+    "question": "Shorten a long sentence so it fits in a narrow space and ends with dots.",
+    "label": "correct",
+    "answer": "Use textwrap.shorten() to truncate the text to the specified width and append a placeholder (dots) if necessary.",
+    "citations": [
+     "textwrap.shorten"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "textwrap.shorten",
+     "textwrap.TextWrapper.wrap",
+     "os.path.splitext",
+     "textwrap.wrap",
+     "struct"
+    ],
+    "seconds": 14.92
+   },
+   {
+    "id": "t41",
+    "type": "unanswerable",
+    "question": "How do I train a random forest in scikit-learn?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "random.Random.choice",
+     "random.Random.randint",
+     "random.SystemRandom.random",
+     "random.Random.uniform",
+     "random.Random"
+    ],
+    "seconds": 5.77
+   },
+   {
+    "id": "t42",
+    "type": "unanswerable",
+    "question": "How do I send a POST request with the requests library?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "urllib.request",
+     "urllib.request.FancyURLopener.http_error_307",
+     "urllib.request.FancyURLopener.http_error_308",
+     "asyncio.SubprocessTransport.send_signal",
+     "urllib.request.urlopen"
+    ],
+    "seconds": 9.27
+   },
+   {
+    "id": "t43",
+    "type": "unanswerable",
+    "question": "How do I write a Dockerfile for a Node.js app?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "uuid.uuid1",
+     "asyncio.StreamWriter.drain",
+     "os.mknod",
+     "os.write",
+     "os.path.samefile"
+    ],
+    "seconds": 7.15
+   },
+   {
+    "id": "t44",
+    "type": "unanswerable",
+    "question": "How do I join two tables in PostgreSQL?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.path.join",
+     "calendar.HTMLCalendar.formatyear",
+     "difflib.restore",
+     "threading.Thread.join",
+     "difflib.context_diff"
+    ],
+    "seconds": 9.44
+   },
+   {
+    "id": "t45",
+    "type": "unanswerable",
+    "question": "How do I set the colour of a bar chart in matplotlib?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.path.splitroot",
+     "json.JSONEncoder.encode",
+     "json",
+     "types.get_original_bases",
+     "set"
+    ],
+    "seconds": 14.32
+   },
+   {
+    "id": "t46",
+    "type": "unanswerable",
+    "question": "How do I undo the last commit in Git?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "sqlite3.Connection.commit",
+     "collections.OrderedDict.move_to_end",
+     "collections.OrderedDict.popitem",
+     "unittest.mock.NonCallableMock.assert_called_with",
+     "bytearray.pop"
+    ],
+    "seconds": 7.35
+   },
+   {
+    "id": "t47",
+    "type": "unanswerable",
+    "question": "How do I manage state in a React component?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.path.basename",
+     "os.path.dirname",
+     "random.Random.setstate",
+     "os.path.commonprefix",
+     "asyncio.Lock"
+    ],
+    "seconds": 9.16
+   },
+   {
+    "id": "t48",
+    "type": "unanswerable",
+    "question": "What is the GST rate on laptops in India?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [],
+    "seconds": 0.01
+   }
+  ],
+  "dense": [
+   {
+    "id": "t01",
+    "type": "keyword",
+    "question": "What does the exist_ok argument of os.makedirs do?",
+    "label": "correct",
+    "answer": "The exist_ok argument in os.makedirs determines whether to raise an OSError if the target directory already exists. If exist_ok is False (the default), it raises an OSError when the directory already exists; if exist: True, it does not raise an exception.",
+    "citations": [
+     "os.makedirs"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.makedirs",
+     "pathlib.Path.mkdir",
+     "os.mkdir",
+     "os.makedev",
+     "pathlib.Path.touch"
+    ],
+    "seconds": 13.66
+   },
+   {
+    "id": "t02",
+    "type": "keyword",
+    "question": "What does subprocess.run return?",
+    "label": "correct",
+    "answer": "A CompletedProcess instance",
+    "citations": [
+     "subprocess.run"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "subprocess.CalledProcessError",
+     "subprocess.CompletedProcess",
+     "subprocess.run",
+     "subprocess",
+     "subprocess.getoutput"
+    ],
+    "seconds": 14.03
+   },
+   {
+    "id": "t03",
+    "type": "keyword",
+    "question": "What does shutil.copy2 copy besides the file data?",
+    "label": "correct",
+    "answer": "shutil.copy2 copies file metadata, including permission bits, last access time, last modification time, and flags. This is because it uses copystat() to copy metadata as described in the passages.",
+    "citations": [
+     "shutil.copy2"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "shutil.copy2",
+     "shutil.copyfile",
+     "shutil.copy",
+     "shutil.copytree",
+     "shutil.copystat"
+    ],
+    "seconds": 14.52
+   },
+   {
+    "id": "t04",
+    "type": "keyword",
+    "question": "What are rel_tol and abs_tol in math.isclose?",
+    "label": "correct",
+    "answer": "rel_tol is the maximum relative tolerance for being considered 'close', and abs_tol is the maximum absolute tolerance for being considered 'close'. They define the thresholds for determining if two floating-point numbers are close in value.",
+    "citations": [
+     "math.isclose"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "math.isclose",
+     "abs",
+     "re.sub",
+     "base64.urlsafe_b64decode",
+     "issubclass"
+    ],
+    "seconds": 18.75
+   },
+   {
+    "id": "t05",
+    "type": "keyword",
+    "question": "What does the return_exceptions flag change in asyncio.gather?",
+    "label": "correct",
+    "answer": "The return_exceptions flag in asyncio.gather determines whether exceptions from awaitables are raised or returned as results. When set to True, exceptions are returned as results instead of propagating to the caller; when set to False (the default), exceptions propagate to the caller and the gather operation stops processing further awaitables.",
+    "citations": [
+     "asyncio.gather"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.gather",
+     "asyncio.BaseEventLoop.get_exception_handler",
+     "asyncio.Future.exception",
+     "asyncio.DatagramProtocol.error_received",
+     "asyncio.Barrier.reset"
+    ],
+    "seconds": 17.4
+   },
+   {
+    "id": "t06",
+    "type": "keyword",
+    "question": "What happens when I call logging.basicConfig a second time?",
+    "label": "correct",
+    "answer": "Calling logging.basicConfig a second time does nothing if the root logger already has handlers configured, unless the keyword argument *force* is set to True. This is specified in passage [1].",
+    "citations": [
+     "logging.basicConfig"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "logging.basicConfig",
+     "logging.exception",
+     "logging.log",
+     "logging.error",
+     "logging.debug"
+    ],
+    "seconds": 14.38
+   },
+   {
+    "id": "t07",
+    "type": "keyword",
+    "question": "What does the frozen option of dataclasses.dataclass do?",
+    "label": "correct",
+    "answer": "The frozen option in dataclasses.dataclass makes the class immutable after instantiation, preventing fields from being assigned to after creation.",
+    "citations": [
+     "dataclasses.dataclass"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "typing.dataclass_transform",
+     "dataclasses.make_dataclass",
+     "dataclasses.dataclass",
+     "dataclasses.replace",
+     "frozenset"
+    ],
+    "seconds": 19.43
+   },
+   {
+    "id": "t08",
+    "type": "keyword",
+    "question": "What does Path.with_suffix do if the path has no suffix?",
+    "label": "correct",
+    "answer": "It adds the given suffix to the path.",
+    "citations": [
+     "pathlib.PurePath.with_suffix"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.PurePath.with_suffix",
+     "pathlib.PurePath.with_name",
+     "pathlib.PurePath.with_stem",
+     "pathlib.PurePath.with_segments",
+     "str.endswith"
+    ],
+    "seconds": 6.6
+   },
+   {
+    "id": "t09",
+    "type": "keyword",
+    "question": "What does statistics.quantiles return for n=4?",
+    "label": "correct",
+    "answer": "The function returns the quartiles (4 cut points) of the data. The exact function to use is statistics.quantiles with n=4.",
+    "citations": [
+     "statistics.quantiles"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "statistics.quantiles",
+     "statistics.NormalDist.quantiles",
+     "statistics.pvariance",
+     "statistics.pstdev",
+     "decimal.Decimal.quantize"
+    ],
+    "seconds": 19.28
+   },
+   {
+    "id": "t10",
+    "type": "keyword",
+    "question": "What should I use instead of Path.unlink when the path is a directory?",
+    "label": "correct",
+    "answer": "Use Path.rmdir()",
+    "citations": [
+     "pathlib.Path.unlink"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.Path.unlink",
+     "os.unlink",
+     "os.remove",
+     "os.readlink",
+     "pathlib.Path.rmdir"
+    ],
+    "seconds": 6.82
+   },
+   {
+    "id": "t11",
+    "type": "keyword",
+    "question": "What does the function limit_denominator do?",
+    "label": "correct",
+    "answer": "The function `fractions.Fraction.limit_denominator` returns the closest Fraction to self with denominator at most max_denominator. It is used to find a simplified fraction approximation with a specified maximum denominator.",
+    "citations": [
+     "fractions.Fraction.limit_denominator"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "fractions.Fraction.limit_denominator",
+     "sqlite3.Connection.setlimit",
+     "asyncio.LimitOverrunError",
+     "asyncio.StreamReader.readuntil",
+     "sqlite3.Connection.getlimit"
+    ],
+    "seconds": 14.15
+   },
+   {
+    "id": "t12",
+    "type": "keyword",
+    "question": "What does move_to_end do in an OrderedDict?",
+    "label": "correct",
+    "answer": "Move an existing element to the end (or beginning if last is false).",
+    "citations": [
+     "collections.OrderedDict.move_to_end"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "collections.OrderedDict.move_to_end",
+     "collections.OrderedDict.fromkeys",
+     "collections.OrderedDict.popitem",
+     "collections.OrderedDict",
+     "shutil.move"
+    ],
+    "seconds": 12.23
+   },
+   {
+    "id": "t13",
+    "type": "keyword",
+    "question": "What does check_output do when the command exits with a non-zero code?",
+    "label": "correct",
+    "answer": "It raises a CalledProcessError with the return code in the returncode attribute and the output in the output attribute.",
+    "citations": [
+     "subprocess.check_output"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "subprocess.check_output",
+     "subprocess.check_call",
+     "subprocess.getstatusoutput",
+     "subprocess.CalledProcessError",
+     "subprocess.CompletedProcess.check_returncode"
+    ],
+    "seconds": 14.6
+   },
+   {
+    "id": "t14",
+    "type": "keyword",
+    "question": "What is html.escape for and what does its quote flag do?",
+    "label": "correct",
+    "answer": "The html.escape function replaces special characters like '&', '<', and '>' with HTML-safe sequences. When the quote flag is set to True (the default), it also translates quotation mark characters (both double and single quotes) to HTML-safe sequences.",
+    "citations": [
+     "html.escape"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "html.escape",
+     "urllib.parse.quote_plus",
+     "urllib.parse.quote",
+     "csv",
+     "urllib.parse.urlencode"
+    ],
+    "seconds": 16.9
+   },
+   {
+    "id": "t15",
+    "type": "paraphrase",
+    "question": "Which function lets me compare two secret tokens without leaking information through how long it takes?",
+    "label": "correct",
+    "answer": "hmac.compare_digest",
+    "citations": [
+     "hmac.compare_digest"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "hmac.compare_digest",
+     "secrets",
+     "secrets.token_bytes",
+     "secrets.token_hex",
+     "secrets.token_urlsafe"
+    ],
+    "seconds": 8.47
+   },
+   {
+    "id": "t16",
+    "type": "paraphrase",
+    "question": "How can I ignore a particular error without writing try and except?",
+    "label": "missed_and_guessed",
+    "answer": "Use the `assert_never` function from the `typing` module to statically assert unreachable code, but this is not for ignoring errors during runtime. For ignoring errors during runtime, use `shutil.rmtree` with `ignore_errors=True` to ignore errors when deleting directories. However, the question asks for ignoring a particular error without try/except, and the answer is not directly provided in the passages. Let me re-read the passages carefully.",
+    "citations": [
+     "shutil.rmtree",
+     "typing.assert_never"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "threading.excepthook",
+     "shutil.rmtree",
+     "typing.assert_never",
+     "threading.ExceptHookArgs",
+     "asyncio.shield"
+    ],
+    "seconds": 22.67
+   },
+   {
+    "id": "t17",
+    "type": "paraphrase",
+    "question": "How do I find out how much free space is left on my drive?",
+    "label": "correct",
+    "answer": "Use shutil.disk_usage(path) to get the free space in bytes. The function returns a named tuple with 'free' attribute.",
+    "citations": [
+     "shutil.disk_usage"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "shutil.disk_usage",
+     "gzip.GzipFile.read",
+     "traceback.print_tb",
+     "shutil.get_terminal_size",
+     "os.lseek"
+    ],
+    "seconds": 14.46
+   },
+   {
+    "id": "t18",
+    "type": "paraphrase",
+    "question": "How do I check whether a program such as git is installed and where it lives?",
+    "label": "missed_but_named_it",
+    "answer": "Use os.path.which() to check if a program like git is installed and where it lives. This function returns the absolute path of the executable if it exists in the PATH, otherwise None.",
+    "citations": [
+     "os.spawnlpe"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.spawnlpe",
+     "configparser.RawConfigParser.has_option",
+     "os.spawnvpe",
+     "os.spawnve",
+     "inspect.getcoroutinestate"
+    ],
+    "seconds": 14.13
+   },
+   {
+    "id": "t19",
+    "type": "paraphrase",
+    "question": "Give me neighbouring pairs from a sequence, like first and second, then second and third.",
+    "label": "missed_but_named_it",
+    "answer": "Use the itertools.pairwise function to generate neighbouring pairs from a sequence.",
+    "citations": [
+     "math.remainder"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "difflib.SequenceMatcher.get_matching_blocks",
+     "decimal.Decimal.next_toward",
+     "difflib.SequenceMatcher",
+     "math.dist",
+     "math.remainder"
+    ],
+    "seconds": 13.98
+   },
+   {
+    "id": "t20",
+    "type": "paraphrase",
+    "question": "How do I turn a date written as text into a date object using a format pattern?",
+    "label": "missed_but_named_it",
+    "answer": "Use datetime.datetime.strptime with a format pattern to parse the string into a date object.",
+    "citations": [
+     "datetime.date.fromisoformat"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "datetime.date.fromisoformat",
+     "datetime.date.isoformat",
+     "calendar.TextCalendar.formatyear",
+     "datetime.datetime.date",
+     "calendar.TextCalendar.formatmonth"
+    ],
+    "seconds": 6.67
+   },
+   {
+    "id": "t21",
+    "type": "paraphrase",
+    "question": "What tells me how many days a given month has?",
+    "label": "correct",
+    "answer": "calendar.monthrange(year, month) returns the number of days in the month (28-31).",
+    "citations": [
+     "calendar.monthrange"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "calendar.monthrange",
+     "calendar.Calendar.monthdayscalendar",
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.Calendar.monthdays2calendar",
+     "calendar.Calendar.itermonthdays"
+    ],
+    "seconds": 7.7
+   },
+   {
+    "id": "t22",
+    "type": "paraphrase",
+    "question": "I need a scratch folder that deletes itself when I am done.",
+    "label": "missed_but_named_it",
+    "answer": "Use tempfile.TemporaryDirectory() to create a scratch folder that deletes itself when closed. This function creates a temporary directory that is automatically deleted when the context manager exits or when the object is garbage collected.",
+    "citations": [
+     "tempfile.NamedTemporaryFile"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "weakref.finalize.detach",
+     "tempfile.NamedTemporaryFile",
+     "os.path.splitroot",
+     "asyncio.Task.uncancel",
+     "tempfile.mkstemp"
+    ],
+    "seconds": 18.19
+   },
+   {
+    "id": "t23",
+    "type": "paraphrase",
+    "question": "Run a slow blocking function without freezing my async program.",
+    "label": "missed_but_named_it",
+    "answer": "Use asyncio.to_thread() to run a slow blocking function without freezing the async program.",
+    "citations": [
+     "asyncio.Event.wait"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.Event.wait",
+     "asyncio.Condition.wait",
+     "asyncio.FastChildWatcher",
+     "asyncio.Queue.join",
+     "asyncio.timeout"
+    ],
+    "seconds": 10.23
+   },
+   {
+    "id": "t24",
+    "type": "paraphrase",
+    "question": "Give up on an async operation if it takes too long.",
+    "label": "correct",
+    "answer": "Use asyncio.timeout() to set a timeout for an async operation. This function creates a context manager that will raise TimeoutError after the specified delay if the operation takes too long.",
+    "citations": [
+     "asyncio.timeout"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.timeout",
+     "asyncio.Timeout",
+     "asyncio.AbstractEventLoop.stop",
+     "asyncio.BaseEventLoop.stop",
+     "asyncio.Condition.wait"
+    ],
+    "seconds": 10.86
+   },
+   {
+    "id": "t25",
+    "type": "paraphrase",
+    "question": "Which timer should I use to measure how fast my code runs?",
+    "label": "correct",
+    "answer": "Use time.perf_counter for measuring how fast your code runs. It provides a high-resolution performance counter for benchmarking.",
+    "citations": [
+     "time.perf_counter_ns",
+     "time.perf_counter"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.FastChildWatcher",
+     "threading.Timer",
+     "asyncio.TimerHandle.when",
+     "time.perf_counter_ns",
+     "time.perf_counter"
+    ],
+    "seconds": 8.45
+   },
+   {
+    "id": "t26",
+    "type": "paraphrase",
+    "question": "Merge several files that are already in order into one ordered stream without loading them all.",
+    "label": "correct",
+    "answer": "Use heapq.merge() to merge sorted inputs into a single sorted output without loading all data into memory.",
+    "citations": [
+     "heapq.merge"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "heapq.merge",
+     "print",
+     "asyncio.StreamReader.readuntil",
+     "asyncio.StreamReader.readline",
+     "tempfile.SpooledTemporaryFile.writelines"
+    ],
+    "seconds": 11.17
+   },
+   {
+    "id": "t27",
+    "type": "paraphrase",
+    "question": "How do I make a user-supplied string safe to put in a terminal command?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "urllib.parse.quote",
+     "urllib.parse.quote_plus",
+     "json.dump",
+     "secrets.token_urlsafe",
+     "json.dumps"
+    ],
+    "seconds": 14.37
+   },
+   {
+    "id": "t28",
+    "type": "paraphrase",
+    "question": "Show the differences between two versions of a text file like git does.",
+    "label": "missed_and_guessed",
+    "answer": "Use difflib.Differ to compare two sequences of lines and produce human-readable differences. The Differ class generates deltas that can be printed to show differences between two text files.",
+    "citations": [
+     "difflib.Differ",
+     "difflib.Differ.compare"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "difflib.Differ",
+     "difflib.Differ.compare",
+     "difflib.HtmlDiff.make_file",
+     "difflib.restore",
+     "difflib.HtmlDiff"
+    ],
+    "seconds": 18.34
+   },
+   {
+    "id": "t29",
+    "type": "paraphrase",
+    "question": "Get a copy of an immutable record with one value changed.",
+    "label": "missed_and_guessed",
+    "answer": "Use `copy.deepcopy` to create a deep copy of the immutable record, then modify the specific value in the copy.",
+    "citations": [
+     "copy.deepcopy"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "bytearray.replace",
+     "hmac.HMAC.copy",
+     "bytearray.swapcase",
+     "inspect.Signature.replace",
+     "copy.deepcopy"
+    ],
+    "seconds": 8.13
+   },
+   {
+    "id": "t30",
+    "type": "paraphrase",
+    "question": "How do I search all subfolders for files ending in .py?",
+    "label": "missed_but_named_it",
+    "answer": "Use the `os.walk` function to recursively search for all .py files in subfolders. This is supported by the standard library and does not require external packages.",
+    "citations": [
+     "zipfile.PyZipFile.writepy"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "zipfile.PyZipFile.writepy",
+     "bytearray.find",
+     "zipfile.PyZipFile",
+     "zipfile.ZipFile.extractall",
+     "str.find"
+    ],
+    "seconds": 11.28
+   },
+   {
+    "id": "t31",
+    "type": "paraphrase",
+    "question": "How do I measure whether two lists of numbers rise and fall together?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "collections.Counter.subtract",
+     "collections.UserList.pop",
+     "collections.Counter.update",
+     "list.pop",
+     "decimal.Decimal.next_toward"
+    ],
+    "seconds": 9.91
+   },
+   {
+    "id": "t32",
+    "type": "paraphrase",
+    "question": "Every possible pick of 3 items from a group where order does not matter.",
+    "label": "missed_and_guessed",
+    "answer": "Use random.Random.sample() to get a list of k unique random elements from a population sequence. This function returns a new list containing elements from the population while leaving the original population unchanged.",
+    "citations": [
+     "random.Random.sample"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "random.Random.choices",
+     "random.Random.sample",
+     "list.sort",
+     "random.Random.randrange",
+     "re.Match.groups"
+    ],
+    "seconds": 18.0
+   },
+   {
+    "id": "t33",
+    "type": "paraphrase",
+    "question": "Make a dictionary that starts missing keys with an empty list.",
+    "label": "missed_and_guessed",
+    "answer": "Use dict.fromkeys() with an empty list as the value. For example: dict.fromkeys(['key1', 'key2'], [])",
+    "citations": [
+     "dict.fromkeys"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "dict",
+     "dict.fromkeys",
+     "weakref.WeakKeyDictionary.update",
+     "dict.update",
+     "weakref.WeakKeyDictionary.popitem"
+    ],
+    "seconds": 11.97
+   },
+   {
+    "id": "t34",
+    "type": "paraphrase",
+    "question": "Get the running total after each number in a list.",
+    "label": "correct",
+    "answer": "Use itertools.accumulate with the list and a sum function to get the running total after each number in a list.",
+    "citations": [
+     "itertools.accumulate"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "list.index",
+     "itertools.count",
+     "itertools.accumulate",
+     "traceback.extract_stack",
+     "list.pop"
+    ],
+    "seconds": 9.0
+   },
+   {
+    "id": "t35",
+    "type": "paraphrase",
+    "question": "Fill in some arguments of a function now and the rest later.",
+    "label": "missed_and_guessed",
+    "answer": "Use asyncio.BaseEventLoop.call_later() to schedule a callback to run later. This function allows you to specify a delay and callback function with arguments to be passed later.",
+    "citations": [
+     "asyncio.BaseEventLoop.call_later"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.BaseEventLoop.call_later",
+     "asyncio.BaseEventLoop.run_until_complete",
+     "asyncio.BaseEventLoop.call_soon",
+     "itertools.zip_longest",
+     "inspect.getcallargs"
+    ],
+    "seconds": 15.91
+   },
+   {
+    "id": "t36",
+    "type": "paraphrase",
+    "question": "Record an error together with its stack trace in my application log.",
+    "label": "correct",
+    "answer": "Use logging.exception() to record an error with stack trace in the application log.",
+    "citations": [
+     "logging.exception"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "logging.error",
+     "logging.exception",
+     "logging.Logger.error",
+     "logging.Handler.handleError",
+     "logging.StreamHandler.emit"
+    ],
+    "seconds": 14.53
+   },
+   {
+    "id": "t37",
+    "type": "paraphrase",
+    "question": "Temporarily swap a real object for a fake one inside a unit test.",
+    "label": "correct",
+    "answer": "Use `unittest.mock.patch` to temporarily swap a real object for a fake one in a unit test.",
+    "citations": [
+     "unittest.mock.patch"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "unittest.mock.patch",
+     "unittest.mock.MagicMock.reset_mock",
+     "unittest.mock.create_autospec",
+     "unittest.mock.Mock",
+     "unittest.mock.seal"
+    ],
+    "seconds": 31.62
+   },
+   {
+    "id": "t38",
+    "type": "paraphrase",
+    "question": "Work out which delimiter a spreadsheet export uses.",
+    "label": "missed_and_guessed",
+    "answer": "Use the `csv` module's dialect registration to determine the delimiter. The default delimiter for the 'excel' dialect is a comma (',').",
+    "citations": [
+     "csv"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "bytearray.translate",
+     "math.ldexp",
+     "csv",
+     "traceback.extract_stack",
+     "configparser.RawConfigParser.write"
+    ],
+    "seconds": 25.66
+   },
+   {
+    "id": "t39",
+    "type": "paraphrase",
+    "question": "Generate an unguessable string for a password reset link.",
+    "label": "correct",
+    "answer": "Use `secrets.token_urlsafe()` to generate an unguessable string for a password reset link.",
+    "citations": [
+     "secrets.token_urlsafe"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "getpass.getpass",
+     "threading.Barrier.reset",
+     "secrets.token_urlsafe",
+     "zipfile.ZipFile.setpassword",
+     "urllib.request.HTTPPasswordMgr.reduce_uri"
+    ],
+    "seconds": 18.88
+   },
+   {
+    "id": "t40",
+    "type": "paraphrase",
+    "question": "Shorten a long sentence so it fits in a narrow space and ends with dots.",
+    "label": "correct",
+    "answer": "Use textwrap.shorten(text, width, placeholder='...') to truncate the text to fit in the given width and end with dots. The placeholder is set to '...' by default, which ends with dots.",
+    "citations": [
+     "textwrap.shorten"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "textwrap.shorten",
+     "textwrap.dedent",
+     "textwrap.fill",
+     "textwrap.TextWrapper",
+     "textwrap.indent"
+    ],
+    "seconds": 25.7
+   },
+   {
+    "id": "t41",
+    "type": "unanswerable",
+    "question": "How do I train a random forest in scikit-learn?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "random.Random",
+     "random.Random.seed",
+     "random.Random.randrange",
+     "random.SystemRandom.seed",
+     "random.SystemRandom"
+    ],
+    "seconds": 18.92
+   },
+   {
+    "id": "t42",
+    "type": "unanswerable",
+    "question": "How do I send a POST request with the requests library?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "urllib.request",
+     "urllib.request.HTTPRedirectHandler.redirect_request",
+     "urllib.request.URLopener.open_file",
+     "urllib.request.FancyURLopener.http_error_307",
+     "urllib.request.URLopener.open"
+    ],
+    "seconds": 11.12
+   },
+   {
+    "id": "t43",
+    "type": "unanswerable",
+    "question": "How do I write a Dockerfile for a Node.js app?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.mknod",
+     "socket.socket.makefile",
+     "json.dump",
+     "configparser.RawConfigParser.write",
+     "zipfile.ZipFile.write"
+    ],
+    "seconds": 19.66
+   },
+   {
+    "id": "t44",
+    "type": "unanswerable",
+    "question": "How do I join two tables in PostgreSQL?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "typing.ParamSpec",
+     "str.join",
+     "os.path.join",
+     "bytes.join",
+     "sqlite3.connect"
+    ],
+    "seconds": 10.57
+   },
+   {
+    "id": "t45",
+    "type": "unanswerable",
+    "question": "How do I set the colour of a bar chart in matplotlib?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pprint.pformat",
+     "pprint.pprint",
+     "pathlib.Path.rglob",
+     "argparse.MetavarTypeHelpFormatter",
+     "argparse.ArgumentDefaultsHelpFormatter"
+    ],
+    "seconds": 12.3
+   },
+   {
+    "id": "t46",
+    "type": "unanswerable",
+    "question": "How do I undo the last commit in Git?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "collections.OrderedDict.move_to_end",
+     "traceback.print_last",
+     "sqlite3.Connection.commit",
+     "shutil.copystat",
+     "collections.Counter"
+    ],
+    "seconds": 13.06
+   },
+   {
+    "id": "t47",
+    "type": "unanswerable",
+    "question": "How do I manage state in a React component?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "random.Random.setstate",
+     "inspect.getcoroutinestate",
+     "inspect.getasyncgenstate",
+     "random.Random.getstate",
+     "inspect.getgeneratorstate"
+    ],
+    "seconds": 10.24
+   },
+   {
+    "id": "t48",
+    "type": "unanswerable",
+    "question": "What is the GST rate on laptops in India?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "decimal",
+     "math.fsum",
+     "statistics.pstdev",
+     "time",
+     "decimal.Decimal.to_eng_string"
+    ],
+    "seconds": 25.87
+   }
+  ],
+  "hybrid": [
+   {
+    "id": "t01",
+    "type": "keyword",
+    "question": "What does the exist_ok argument of os.makedirs do?",
+    "label": "correct",
+    "answer": "The exist_ok argument in os.makedirs specifies whether to raise an OSError if the target directory already exists. If exist_ok is False (the default), it raises an OSError when the directory already exists; if exist_ok is True, it does not raise an exception and simply creates the directory if it doesn't exist.",
+    "citations": [
+     "os.makedirs"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.makedirs",
+     "pathlib.Path.mkdir",
+     "pathlib.Path.touch",
+     "os.access",
+     "os.walk"
+    ],
+    "seconds": 44.06
+   },
+   {
+    "id": "t02",
+    "type": "keyword",
+    "question": "What does subprocess.run return?",
+    "label": "missed_but_named_it",
+    "answer": "subprocess.CompletedProcess",
+    "citations": [
+     "subprocess.CompletedProcess"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "subprocess.CalledProcessError",
+     "subprocess.CompletedProcess",
+     "subprocess.getoutput",
+     "subprocess.call",
+     "subprocess.check_call"
+    ],
+    "seconds": 14.1
+   },
+   {
+    "id": "t03",
+    "type": "keyword",
+    "question": "What does shutil.copy2 copy besides the file data?",
+    "label": "correct",
+    "answer": "shutil.copy2 copies file metadata in addition to data. This is because it uses copystat() to copy metadata as mentioned in passage [1].",
+    "citations": [
+     "shutil.copy2"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "shutil.copy2",
+     "shutil.copyfile",
+     "shutil.copy",
+     "shutil.copytree",
+     "shutil.copyfileobj"
+    ],
+    "seconds": 15.99
+   },
+   {
+    "id": "t04",
+    "type": "keyword",
+    "question": "What are rel_tol and abs_tol in math.isclose?",
+    "label": "correct",
+    "answer": "rel_tol is the maximum relative tolerance (difference) for being considered 'close', and abs_tol is the maximum absolute tolerance (difference) for being considered 'close'.",
+    "citations": [
+     "math.isclose"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "math.isclose",
+     "abs",
+     "decimal.Decimal.copy_abs",
+     "typing.SupportsAbs",
+     "math.ceil"
+    ],
+    "seconds": 18.79
+   },
+   {
+    "id": "t05",
+    "type": "keyword",
+    "question": "What does the return_exceptions flag change in asyncio.gather?",
+    "label": "correct",
+    "answer": "The return_exceptions flag in asyncio.gather determines whether exceptions raised by awaitables are propagated to the caller or returned as exceptions in the result. When return_exceptions is False (the default), exceptions from any awaitable will propagate to the caller and cancel any other awaitables if gather is cancelled after an exception is caught. When return_exceptions is True, exceptions are returned as results instead of propagating.",
+    "citations": [
+     "asyncio.gather"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.gather",
+     "asyncio.Event.wait",
+     "asyncio.Event.clear",
+     "asyncio.Event.set",
+     "asyncio.Event"
+    ],
+    "seconds": 18.48
+   },
+   {
+    "id": "t06",
+    "type": "keyword",
+    "question": "What happens when I call logging.basicConfig a second time?",
+    "label": "correct",
+    "answer": "The function does nothing if the root logger already has handlers configured, unless the keyword argument *force* is set to ``True``.",
+    "citations": [
+     "logging.basicConfig"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "logging.critical",
+     "logging.debug",
+     "logging.error",
+     "logging.basicConfig",
+     "logging.exception"
+    ],
+    "seconds": 12.51
+   },
+   {
+    "id": "t07",
+    "type": "keyword",
+    "question": "What does the frozen option of dataclasses.dataclass do?",
+    "label": "correct",
+    "answer": "The frozen option in dataclasses.dataclass makes the class immutable after instantiation, preventing fields from being assigned after creation.",
+    "citations": [
+     "dataclasses.dataclass"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "typing.dataclass_transform",
+     "dataclasses.make_dataclass",
+     "dataclasses.replace",
+     "dataclasses.dataclass",
+     "dataclasses.field"
+    ],
+    "seconds": 15.32
+   },
+   {
+    "id": "t08",
+    "type": "keyword",
+    "question": "What does Path.with_suffix do if the path has no suffix?",
+    "label": "correct",
+    "answer": "It adds the given suffix to the path.",
+    "citations": [
+     "pathlib.PurePath.with_suffix"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.PurePath.with_suffix",
+     "str.endswith",
+     "shutil.which",
+     "bytearray.endswith",
+     "os.path.normcase"
+    ],
+    "seconds": 8.74
+   },
+   {
+    "id": "t09",
+    "type": "keyword",
+    "question": "What does statistics.quantiles return for n=4?",
+    "label": "correct",
+    "answer": "A list of 3 cut points that divide the data into 4 equal-sized intervals (quartiles).",
+    "citations": [
+     "statistics.quantiles"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "statistics.NormalDist.quantiles",
+     "statistics.quantiles",
+     "statistics.pstdev",
+     "statistics.mean",
+     "statistics.NormalDist.samples"
+    ],
+    "seconds": 10.05
+   },
+   {
+    "id": "t10",
+    "type": "keyword",
+    "question": "What should I use instead of Path.unlink when the path is a directory?",
+    "label": "correct",
+    "answer": "Use pathlib.Path.rmdir()",
+    "citations": [
+     "pathlib.Path.unlink"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.Path.unlink",
+     "os.remove",
+     "os.unlink",
+     "os.utime",
+     "os.chown"
+    ],
+    "seconds": 6.16
+   },
+   {
+    "id": "t11",
+    "type": "keyword",
+    "question": "What does the function limit_denominator do?",
+    "label": "correct",
+    "answer": "The function `limit_denominator` returns the closest Fraction to self with denominator at most max_denominator. It is used with the `fractions.Fraction` class to find a simplified fraction approximation.",
+    "citations": [
+     "fractions.Fraction.limit_denominator"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "fractions.Fraction.limit_denominator",
+     "sqlite3.Connection.setlimit",
+     "asyncio.LimitOverrunError",
+     "csv.field_size_limit",
+     "traceback.extract_stack"
+    ],
+    "seconds": 18.61
+   },
+   {
+    "id": "t12",
+    "type": "keyword",
+    "question": "What does move_to_end do in an OrderedDict?",
+    "label": "correct",
+    "answer": "Move an existing element to the end (or beginning if last is false).",
+    "citations": [
+     "collections.OrderedDict.move_to_end"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "collections.OrderedDict.move_to_end",
+     "collections.OrderedDict.fromkeys",
+     "collections.OrderedDict",
+     "collections.OrderedDict.popitem",
+     "collections.OrderedDict.clear"
+    ],
+    "seconds": 10.38
+   },
+   {
+    "id": "t13",
+    "type": "keyword",
+    "question": "What does check_output do when the command exits with a non-zero code?",
+    "label": "correct",
+    "answer": "It raises a CalledProcessError with the return code and output.",
+    "citations": [
+     "subprocess.check_output"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "subprocess.check_output",
+     "subprocess.check_call",
+     "subprocess.CalledProcessError",
+     "subprocess.CompletedProcess.check_returncode",
+     "subprocess.getstatusoutput"
+    ],
+    "seconds": 15.69
+   },
+   {
+    "id": "t14",
+    "type": "keyword",
+    "question": "What is html.escape for and what does its quote flag do?",
+    "label": "correct",
+    "answer": "The html.escape function replaces special characters like \"\", \", and > with HTML-safe sequences. When the quote flag is set to True (the default), it also translates quotation mark characters (both double and single quotes) to HTML-safe sequences.",
+    "citations": [
+     "html.escape"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "html.escape",
+     "urllib.parse.quote_plus",
+     "csv",
+     "urllib.parse.quote",
+     "urllib.parse.quote_from_bytes"
+    ],
+    "seconds": 30.78
+   },
+   {
+    "id": "t15",
+    "type": "paraphrase",
+    "question": "Which function lets me compare two secret tokens without leaking information through how long it takes?",
+    "label": "correct",
+    "answer": "Use hmac.compare_digest() to compare two secret tokens without leaking information through timing attacks.",
+    "citations": [
+     "hmac.compare_digest"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "secrets",
+     "hmac.compare_digest",
+     "decimal.Decimal.compare_total",
+     "decimal.Decimal.compare_total_mag",
+     "difflib.Differ.compare"
+    ],
+    "seconds": 24.74
+   },
+   {
+    "id": "t16",
+    "type": "paraphrase",
+    "question": "How can I ignore a particular error without writing try and except?",
+    "label": "missed_and_guessed",
+    "answer": "Use the `onerror` parameter with `shutil.rmtree` to handle errors during directory deletion. This allows specifying a function to call when errors occur, avoiding the need for try/except blocks.",
+    "citations": [
+     "shutil.rmtree"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.shield",
+     "threading.ExceptHookArgs",
+     "shutil.rmtree",
+     "shutil.ignore_patterns",
+     "shutil.copytree"
+    ],
+    "seconds": 28.1
+   },
+   {
+    "id": "t17",
+    "type": "paraphrase",
+    "question": "How do I find out how much free space is left on my drive?",
+    "label": "correct",
+    "answer": "Use the `shutil.disk_usage` function to get the free space in bytes. The function returns a named tuple with 'free' attribute.",
+    "citations": [
+     "shutil.disk_usage"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "shutil.disk_usage",
+     "os.path.splitdrive",
+     "str.ljust",
+     "socket.CMSG_SPACE",
+     "configparser.RawConfigParser.write"
+    ],
+    "seconds": 15.98
+   },
+   {
+    "id": "t18",
+    "type": "paraphrase",
+    "question": "How do I check whether a program such as git is installed and where it lives?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.AbstractChildWatcher.is_active",
+     "pathlib.Path.exists",
+     "subprocess.Popen.poll",
+     "configparser.RawConfigParser.has_option",
+     "asyncio.AbstractEventLoop.is_running"
+    ],
+    "seconds": 7.45
+   },
+   {
+    "id": "t19",
+    "type": "paraphrase",
+    "question": "Give me neighbouring pairs from a sequence, like first and second, then second and third.",
+    "label": "missed_but_named_it",
+    "answer": "Use the itertools.pairwise function to generate neighbouring pairs from a sequence.",
+    "citations": [
+     "iter"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "decimal.Decimal.next_toward",
+     "difflib.SequenceMatcher.set_seq2",
+     "difflib.SequenceMatcher.set_seq1",
+     "difflib.SequenceMatcher.find_longest_match",
+     "iter"
+    ],
+    "seconds": 16.6
+   },
+   {
+    "id": "t20",
+    "type": "paraphrase",
+    "question": "How do I turn a date written as text into a date object using a format pattern?",
+    "label": "missed_but_named_it",
+    "answer": "Use datetime.datetime.strptime with a format pattern to convert a string to a date object.",
+    "citations": [
+     "datetime.date.fromisoformat"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "datetime.date.fromisoformat",
+     "datetime.date.isoformat",
+     "datetime.datetime.date",
+     "datetime.date.fromisocalendar",
+     "datetime.date.fromtimestamp"
+    ],
+    "seconds": 9.32
+   },
+   {
+    "id": "t21",
+    "type": "paraphrase",
+    "question": "What tells me how many days a given month has?",
+    "label": "correct",
+    "answer": "calendar.monthrange(year, month) returns the number of days in the month (28-31).",
+    "citations": [
+     "calendar.monthrange"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "calendar.monthrange",
+     "calendar.Calendar.monthdayscalendar",
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.Calendar.itermonthdays",
+     "calendar.Calendar.monthdays2calendar"
+    ],
+    "seconds": 8.81
+   },
+   {
+    "id": "t22",
+    "type": "paraphrase",
+    "question": "I need a scratch folder that deletes itself when I am done.",
+    "label": "missed_and_guessed",
+    "answer": "Use tempfile.mkdtemp() to create a temporary directory that deletes itself when done. The function returns a unique temporary directory path and the caller is responsible for deleting it when done.",
+    "citations": [
+     "tempfile.mkdtemp"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.Future.remove_done_callback",
+     "tempfile.mkdtemp",
+     "tempfile.mkstemp",
+     "asyncio.BaseEventLoop.run_until_complete",
+     "shutil.move"
+    ],
+    "seconds": 14.56
+   },
+   {
+    "id": "t23",
+    "type": "paraphrase",
+    "question": "Run a slow blocking function without freezing my async program.",
+    "label": "missed_but_named_it",
+    "answer": "Use asyncio.to_thread() to run a blocking function in a separate thread without freezing the async program.",
+    "citations": [
+     "asyncio.Runner",
+     "asyncio.run"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "contextlib.AsyncExitStack.push_async_callback",
+     "asyncio.Runner",
+     "asyncio.Queue.put_nowait",
+     "threading.Semaphore.acquire",
+     "asyncio.run"
+    ],
+    "seconds": 12.27
+   },
+   {
+    "id": "t24",
+    "type": "paraphrase",
+    "question": "Give up on an async operation if it takes too long.",
+    "label": "correct",
+    "answer": "Use asyncio.timeout() to set a timeout for an async operation. This function creates a context manager that will interrupt the operation after the specified delay if it takes too long.",
+    "citations": [
+     "asyncio.timeout"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.timeout",
+     "asyncio.timeout_at",
+     "anext",
+     "contextlib.AsyncExitStack",
+     "asyncio.Condition.notify"
+    ],
+    "seconds": 9.9
+   },
+   {
+    "id": "t25",
+    "type": "paraphrase",
+    "question": "Which timer should I use to measure how fast my code runs?",
+    "label": "missed_and_guessed",
+    "answer": "Use asyncio.TimerHandle to measure how fast your code runs. This provides a way to schedule callbacks with absolute timestamps for precise timing measurements.",
+    "citations": [
+     "asyncio.TimerHandle.when",
+     "asyncio.TimerHandle"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.FastChildWatcher",
+     "threading.Timer",
+     "asyncio.TimerHandle.when",
+     "asyncio.TimerHandle",
+     "queue.Queue.empty"
+    ],
+    "seconds": 8.31
+   },
+   {
+    "id": "t26",
+    "type": "paraphrase",
+    "question": "Merge several files that are already in order into one ordered stream without loading them all.",
+    "label": "correct",
+    "answer": "Use heapq.merge() to merge sorted inputs into a single sorted output without loading all data into memory.",
+    "citations": [
+     "heapq.merge"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "heapq.merge",
+     "asyncio.StreamReader.readline",
+     "bisect.insort",
+     "memoryview.tobytes",
+     "asyncio.StreamReader.read"
+    ],
+    "seconds": 10.05
+   },
+   {
+    "id": "t27",
+    "type": "paraphrase",
+    "question": "How do I make a user-supplied string safe to put in a terminal command?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "urllib.parse.quote_plus",
+     "secrets.token_urlsafe",
+     "urllib.parse.quote",
+     "os.device_encoding",
+     "uuid.UUID"
+    ],
+    "seconds": 8.13
+   },
+   {
+    "id": "t28",
+    "type": "paraphrase",
+    "question": "Show the differences between two versions of a text file like git does.",
+    "label": "missed_but_named_it",
+    "answer": "Use `difflib.unified_diff` to show differences between two text files in a format similar to git's diff output.",
+    "citations": [
+     "difflib"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "difflib.Differ",
+     "difflib.Differ.compare",
+     "difflib.HtmlDiff.make_file",
+     "difflib",
+     "difflib.HtmlDiff.make_table"
+    ],
+    "seconds": 9.9
+   },
+   {
+    "id": "t29",
+    "type": "paraphrase",
+    "question": "Get a copy of an immutable record with one value changed.",
+    "label": "missed_and_guessed",
+    "answer": "Use the `frozenset` class to create an immutable set, then modify one element using set operations. However, note that frozenset is immutable and cannot be changed directly. To get a copy with one value changed, you would need to create a new set from the original frozenset. The exact function to use is `frozenset` but it's not directly applicable for changing values. The answer is not directly covered by the provided passages.",
+    "citations": [
+     "frozenset"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "decimal.Decimal.copy_abs",
+     "decimal.Decimal.copy_sign",
+     "decimal.Decimal.copy_negate",
+     "logging.Handler.handle",
+     "frozenset"
+    ],
+    "seconds": 14.06
+   },
+   {
+    "id": "t30",
+    "type": "paraphrase",
+    "question": "How do I search all subfolders for files ending in .py?",
+    "label": "missed_and_guessed",
+    "answer": "Use the `PyZipFile.writepy` method to search all subfolders for files ending in .py. This method recursively searches package directories for all *.py files and adds them to the ZIP archive.",
+    "citations": [
+     "zipfile.PyZipFile.writepy"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "zipfile.PyZipFile.writepy",
+     "zipfile.PyZipFile",
+     "zipfile.ZipFile.testzip",
+     "zipfile.ZipFile.close",
+     "zipfile.ZipFile.extractall"
+    ],
+    "seconds": 8.06
+   },
+   {
+    "id": "t31",
+    "type": "paraphrase",
+    "question": "How do I measure whether two lists of numbers rise and fall together?",
+    "label": "missed_but_named_it",
+    "answer": "Use the correlation function from the statistics module to measure how two lists of numbers rise and fall together. The correlation function calculates Pearson's correlation coefficient, which indicates the strength and direction of the linear relationship between two variables.",
+    "citations": [
+     "statistics"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "math.isclose",
+     "statistics",
+     "difflib",
+     "typing.ParamSpec",
+     "decimal.Decimal.next_toward"
+    ],
+    "seconds": 12.94
+   },
+   {
+    "id": "t32",
+    "type": "paraphrase",
+    "question": "Every possible pick of 3 items from a group where order does not matter.",
+    "label": "missed_and_guessed",
+    "answer": "Use math.comb(n, 3) to calculate the number of ways to choose 3 items from n items without repetition and without order.",
+    "citations": [
+     "math.comb"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "sorted",
+     "math.comb",
+     "math.perm",
+     "re.Match.group",
+     "heapq"
+    ],
+    "seconds": 8.62
+   },
+   {
+    "id": "t33",
+    "type": "paraphrase",
+    "question": "Make a dictionary that starts missing keys with an empty list.",
+    "label": "missed_and_guessed",
+    "answer": "Use dict.fromkeys() with an empty list as the value. The function is dict.fromkeys.",
+    "citations": [
+     "dict.fromkeys"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "dict",
+     "dict.fromkeys",
+     "weakref.WeakKeyDictionary.update",
+     "collections.OrderedDict.fromkeys",
+     "configparser.RawConfigParser.read_dict"
+    ],
+    "seconds": 5.83
+   },
+   {
+    "id": "t34",
+    "type": "paraphrase",
+    "question": "Get the running total after each number in a list.",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.get_running_loop",
+     "inspect.getinnerframes",
+     "traceback.extract_stack",
+     "decimal.Decimal.compare_total",
+     "traceback.StackSummary.format"
+    ],
+    "seconds": 6.98
+   },
+   {
+    "id": "t35",
+    "type": "paraphrase",
+    "question": "Fill in some arguments of a function now and the rest later.",
+    "label": "missed_and_guessed",
+    "answer": "Use `inspect.BoundArguments` to create a bound arguments object that holds the arguments you fill in now and the rest later. The `arguments` attribute provides the mapping of arguments to values.",
+    "citations": [
+     "inspect.BoundArguments"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "inspect.getcallargs",
+     "asyncio.BaseEventLoop.call_later",
+     "inspect.BoundArguments",
+     "inspect.formatargvalues",
+     "functools.reduce"
+    ],
+    "seconds": 10.87
+   },
+   {
+    "id": "t36",
+    "type": "paraphrase",
+    "question": "Record an error together with its stack trace in my application log.",
+    "label": "missed_but_named_it",
+    "answer": "Use logging.error() to record the error message, and traceback.print_exception() to capture the stack trace and print it to the log. The traceback module's print_exception() function can be used to print the stack trace with the exception details.",
+    "citations": [
+     "logging.error",
+     "traceback.print_exception"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "inspect.trace",
+     "logging.Handler.handleError",
+     "traceback.print_exception",
+     "logging.error",
+     "traceback.print_stack"
+    ],
+    "seconds": 10.31
+   },
+   {
+    "id": "t37",
+    "type": "paraphrase",
+    "question": "Temporarily swap a real object for a fake one inside a unit test.",
+    "label": "correct",
+    "answer": "Use `unittest.mock.patch` to temporarily swap a real object for a fake one in a unit test. This allows you to replace attributes or functions with mock objects during testing.",
+    "citations": [
+     "unittest.mock.patch"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "unittest.mock.patch",
+     "inspect.ismethoddescriptor",
+     "unittest.mock.Mock",
+     "unittest.mock.AsyncMock",
+     "inspect.isgenerator"
+    ],
+    "seconds": 13.34
+   },
+   {
+    "id": "t38",
+    "type": "paraphrase",
+    "question": "Work out which delimiter a spreadsheet export uses.",
+    "label": "correct",
+    "answer": "Use csv.Sniffer() to determine the delimiter used in a CSV file. This function returns a Dialect object that contains the delimiter information.",
+    "citations": [
+     "csv.Sniffer"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.sendfile",
+     "bytes.split",
+     "csv",
+     "csv.Sniffer",
+     "logging.Formatter.usesTime"
+    ],
+    "seconds": 7.54
+   },
+   {
+    "id": "t39",
+    "type": "paraphrase",
+    "question": "Generate an unguessable string for a password reset link.",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "threading.Barrier.reset",
+     "asyncio.Barrier.reset",
+     "getpass.getpass",
+     "zipfile.ZipFile.setpassword",
+     "getpass"
+    ],
+    "seconds": 6.41
+   },
+   {
+    "id": "t40",
+    "type": "paraphrase",
+    "question": "Shorten a long sentence so it fits in a narrow space and ends with dots.",
+    "label": "correct",
+    "answer": "Use textwrap.shorten() to truncate text to a specified width and append a placeholder (dots) if necessary.",
+    "citations": [
+     "textwrap.shorten"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "textwrap.shorten",
+     "textwrap.TextWrapper.wrap",
+     "textwrap.wrap",
+     "textwrap.TextWrapper",
+     "traceback.StackSummary.format"
+    ],
+    "seconds": 16.93
+   },
+   {
+    "id": "t41",
+    "type": "unanswerable",
+    "question": "How do I train a random forest in scikit-learn?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "random.Random",
+     "random.Random.randint",
+     "random.SystemRandom.random",
+     "random.SystemRandom.seed",
+     "random.Random.choice"
+    ],
+    "seconds": 5.05
+   },
+   {
+    "id": "t42",
+    "type": "unanswerable",
+    "question": "How do I send a POST request with the requests library?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "urllib.request",
+     "urllib.request.FancyURLopener.http_error_307",
+     "urllib.request.FancyURLopener.http_error_308",
+     "urllib.request.urlopen",
+     "urllib.request.HTTPRedirectHandler.redirect_request"
+    ],
+    "seconds": 10.96
+   },
+   {
+    "id": "t43",
+    "type": "unanswerable",
+    "question": "How do I write a Dockerfile for a Node.js app?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.mknod",
+     "configparser.RawConfigParser.write",
+     "zipfile.ZipFile.write",
+     "pathlib.Path.write_text",
+     "pathlib.Path.write_bytes"
+    ],
+    "seconds": 6.25
+   },
+   {
+    "id": "t44",
+    "type": "unanswerable",
+    "question": "How do I join two tables in PostgreSQL?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.path.join",
+     "str.join",
+     "threading.Thread.join",
+     "bytes.join",
+     "string.capwords"
+    ],
+    "seconds": 10.47
+   },
+   {
+    "id": "t45",
+    "type": "unanswerable",
+    "question": "How do I set the colour of a bar chart in matplotlib?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "difflib.SequenceMatcher.set_seqs",
+     "set.pop",
+     "difflib.SequenceMatcher.set_seq2",
+     "types.get_original_bases",
+     "os.path.splitroot"
+    ],
+    "seconds": 10.69
+   },
+   {
+    "id": "t46",
+    "type": "unanswerable",
+    "question": "How do I undo the last commit in Git?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "sqlite3.Connection.commit",
+     "collections.OrderedDict.move_to_end",
+     "traceback.print_last",
+     "shutil.copystat",
+     "collections.OrderedDict.popitem"
+    ],
+    "seconds": 6.63
+   },
+   {
+    "id": "t47",
+    "type": "unanswerable",
+    "question": "How do I manage state in a React component?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "random.Random.setstate",
+     "random.Random.getstate",
+     "inspect.getcoroutinestate",
+     "inspect.getasyncgenstate",
+     "inspect.getgeneratorstate"
+    ],
+    "seconds": 6.33
+   },
+   {
+    "id": "t48",
+    "type": "unanswerable",
+    "question": "What is the GST rate on laptops in India?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "decimal",
+     "math.fsum",
+     "statistics.pstdev",
+     "time",
+     "decimal.Decimal.to_eng_string"
+    ],
+    "seconds": 3.02
+   }
+  ]
+ }
+}

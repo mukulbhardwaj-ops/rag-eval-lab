@@ -1,0 +1,78 @@
+# type: keyword    = the question names the function or a distinctive term
+#       paraphrase = the question describes the need in everyday words
+#       unanswerable = the corpus has no answer; the assistant should say so
+# gold: any of these documents answers the question. Written before any retriever was run.
+# expect: a pattern a correct answer must contain. Without it, the answer must name a gold function.
+# split: settings may be tuned on dev only. Headline numbers come from test.
+
+# ---------- dev ----------
+- {id: d01, split: dev, type: keyword, question: "What does Path.touch do when the file is not there yet?", expect: 'creat', gold: [pathlib.Path.touch]}
+- {id: d02, split: dev, type: keyword, question: "How does functools.lru_cache behave when maxsize is None?", expect: 'unbound|without (bound|limit)|disabled|unlimited', gold: [functools.lru_cache]}
+- {id: d03, split: dev, type: keyword, question: "What does json.dumps do with the indent argument?", expect: 'indent|pretty', gold: [json.dumps, json.dump]}
+- {id: d04, split: dev, type: keyword, question: "What does heapq.nlargest return?", expect: 'largest', gold: [heapq.nlargest]}
+- {id: d05, split: dev, type: keyword, question: "What does nbytes control in secrets.token_hex?", expect: 'bytes', gold: [secrets.token_hex]}
+- {id: d06, split: dev, type: keyword, question: "What does copy.deepcopy do?", expect: 'deep|recursiv', gold: [copy.deepcopy, copy]}
+- {id: d07, split: dev, type: paraphrase, question: "How do I delete a folder and everything inside it?", gold: [shutil.rmtree]}
+- {id: d08, split: dev, type: paraphrase, question: "I want to find the spelling closest to what the user typed from a list of valid words.", gold: [difflib.get_close_matches]}
+- {id: d09, split: dev, type: paraphrase, question: "How can I count how often each item occurs in a list?", gold: [collections.Counter, collections.Counter.most_common]}
+- {id: d10, split: dev, type: paraphrase, question: "How do I check whether a year has 366 days?", gold: [calendar.isleap]}
+- {id: d11, split: dev, type: paraphrase, question: "Run several coroutines at the same time and collect all of their results.", gold: [asyncio.gather]}
+- {id: d12, split: dev, type: paraphrase, question: "Remove the shared indentation from a multi-line string.", gold: [textwrap.dedent]}
+- {id: d13, split: dev, type: paraphrase, question: "How do I read a password from the terminal without showing it on screen?", gold: [getpass.getpass]}
+- {id: d14, split: dev, type: paraphrase, question: "Convert a dictionary of parameters into the part of a web address after the question mark.", gold: [urllib.parse.urlencode]}
+- {id: d15, split: dev, type: paraphrase, question: "Where in a sorted list should a new value go so the list stays sorted?", gold: [bisect.bisect_left, bisect.bisect_right, bisect.bisect]}
+- {id: d16, split: dev, type: paraphrase, question: "How do I split a big list into fixed-size chunks?", gold: [itertools.batched]}
+- {id: d17, split: dev, type: unanswerable, question: "How do I create a DataFrame from a CSV file in pandas?", gold: []}
+- {id: d18, split: dev, type: unanswerable, question: "How do I define a route with a path parameter in Flask?", gold: []}
+- {id: d19, split: dev, type: unanswerable, question: "How do I centre a div with CSS?", gold: []}
+- {id: d20, split: dev, type: unanswerable, question: "Which learning rate should I use to fine-tune a transformer in PyTorch?", gold: []}
+
+# ---------- test ----------
+- {id: t01, split: test, type: keyword, question: "What does the exist_ok argument of os.makedirs do?", expect: 'error|exception|raise', gold: [os.makedirs]}
+- {id: t02, split: test, type: keyword, question: "What does subprocess.run return?", expect: 'CompletedProcess', gold: [subprocess.run]}
+- {id: t03, split: test, type: keyword, question: "What does shutil.copy2 copy besides the file data?", expect: 'metadata', gold: [shutil.copy2]}
+- {id: t04, split: test, type: keyword, question: "What are rel_tol and abs_tol in math.isclose?", expect: 'relative|magnitude', gold: [math.isclose]}
+- {id: t05, split: test, type: keyword, question: "What does the return_exceptions flag change in asyncio.gather?", expect: 'exception.*(result|return|treat)|result.*exception', gold: [asyncio.gather]}
+- {id: t06, split: test, type: keyword, question: "What happens when I call logging.basicConfig a second time?", expect: 'nothing|no effect|already', gold: [logging.basicConfig]}
+- {id: t07, split: test, type: keyword, question: "What does the frozen option of dataclasses.dataclass do?", expect: 'assign|modif|immutable|read-only|chang', gold: [dataclasses.dataclass]}
+- {id: t08, split: test, type: keyword, question: "What does Path.with_suffix do if the path has no suffix?", expect: 'add|append', gold: [pathlib.PurePath.with_suffix]}
+- {id: t09, split: test, type: keyword, question: "What does statistics.quantiles return for n=4?", expect: 'quartile|cut point|three|3', gold: [statistics.quantiles]}
+- {id: t10, split: test, type: keyword, question: "What should I use instead of Path.unlink when the path is a directory?", expect: 'rmdir', gold: [pathlib.Path.unlink]}
+- {id: t11, split: test, type: keyword, question: "What does the function limit_denominator do?", expect: 'closest|nearest|approximat', gold: [fractions.Fraction.limit_denominator]}
+- {id: t12, split: test, type: keyword, question: "What does move_to_end do in an OrderedDict?", expect: 'beginning|start|end', gold: [collections.OrderedDict.move_to_end]}
+- {id: t13, split: test, type: keyword, question: "What does check_output do when the command exits with a non-zero code?", expect: 'CalledProcessError', gold: [subprocess.check_output]}
+- {id: t14, split: test, type: keyword, question: "What is html.escape for and what does its quote flag do?", expect: 'quot', gold: [html.escape]}
+- {id: t15, split: test, type: paraphrase, question: "Which function lets me compare two secret tokens without leaking information through how long it takes?", gold: [hmac.compare_digest, secrets.compare_digest]}
+- {id: t16, split: test, type: paraphrase, question: "How can I ignore a particular error without writing try and except?", gold: [contextlib.suppress]}
+- {id: t17, split: test, type: paraphrase, question: "How do I find out how much free space is left on my drive?", gold: [shutil.disk_usage]}
+- {id: t18, split: test, type: paraphrase, question: "How do I check whether a program such as git is installed and where it lives?", gold: [shutil.which]}
+- {id: t19, split: test, type: paraphrase, question: "Give me neighbouring pairs from a sequence, like first and second, then second and third.", gold: [itertools.pairwise]}
+- {id: t20, split: test, type: paraphrase, question: "How do I turn a date written as text into a date object using a format pattern?", gold: [datetime.datetime.strptime, time.strptime]}
+- {id: t21, split: test, type: paraphrase, question: "What tells me how many days a given month has?", gold: [calendar.monthrange]}
+- {id: t22, split: test, type: paraphrase, question: "I need a scratch folder that deletes itself when I am done.", gold: [tempfile.TemporaryDirectory]}
+- {id: t23, split: test, type: paraphrase, question: "Run a slow blocking function without freezing my async program.", gold: [asyncio.to_thread, asyncio.BaseEventLoop.run_in_executor]}
+- {id: t24, split: test, type: paraphrase, question: "Give up on an async operation if it takes too long.", gold: [asyncio.wait_for, asyncio.timeout]}
+- {id: t25, split: test, type: paraphrase, question: "Which timer should I use to measure how fast my code runs?", gold: [time.perf_counter, time.perf_counter_ns]}
+- {id: t26, split: test, type: paraphrase, question: "Merge several files that are already in order into one ordered stream without loading them all.", gold: [heapq.merge]}
+- {id: t27, split: test, type: paraphrase, question: "How do I make a user-supplied string safe to put in a terminal command?", gold: [shlex.quote]}
+- {id: t28, split: test, type: paraphrase, question: "Show the differences between two versions of a text file like git does.", gold: [difflib.unified_diff]}
+- {id: t29, split: test, type: paraphrase, question: "Get a copy of an immutable record with one value changed.", gold: [dataclasses.replace, collections.namedtuple]}
+- {id: t30, split: test, type: paraphrase, question: "How do I search all subfolders for files ending in .py?", gold: [pathlib.Path.rglob, pathlib.Path.glob, glob.glob, glob.iglob, os.walk]}
+- {id: t31, split: test, type: paraphrase, question: "How do I measure whether two lists of numbers rise and fall together?", gold: [statistics.correlation, statistics.covariance]}
+- {id: t32, split: test, type: paraphrase, question: "Every possible pick of 3 items from a group where order does not matter.", gold: [itertools.combinations]}
+- {id: t33, split: test, type: paraphrase, question: "Make a dictionary that starts missing keys with an empty list.", gold: [collections.defaultdict]}
+- {id: t34, split: test, type: paraphrase, question: "Get the running total after each number in a list.", gold: [itertools.accumulate]}
+- {id: t35, split: test, type: paraphrase, question: "Fill in some arguments of a function now and the rest later.", gold: [functools.partial]}
+- {id: t36, split: test, type: paraphrase, question: "Record an error together with its stack trace in my application log.", gold: [logging.Logger.exception, logging.exception]}
+- {id: t37, split: test, type: paraphrase, question: "Temporarily swap a real object for a fake one inside a unit test.", gold: [unittest.mock.patch]}
+- {id: t38, split: test, type: paraphrase, question: "Work out which delimiter a spreadsheet export uses.", gold: [csv.Sniffer, csv.Sniffer.sniff]}
+- {id: t39, split: test, type: paraphrase, question: "Generate an unguessable string for a password reset link.", gold: [secrets.token_urlsafe, secrets.token_hex]}
+- {id: t40, split: test, type: paraphrase, question: "Shorten a long sentence so it fits in a narrow space and ends with dots.", gold: [textwrap.shorten]}
+- {id: t41, split: test, type: unanswerable, question: "How do I train a random forest in scikit-learn?", gold: []}
+- {id: t42, split: test, type: unanswerable, question: "How do I send a POST request with the requests library?", gold: []}
+- {id: t43, split: test, type: unanswerable, question: "How do I write a Dockerfile for a Node.js app?", gold: []}
+- {id: t44, split: test, type: unanswerable, question: "How do I join two tables in PostgreSQL?", gold: []}
+- {id: t45, split: test, type: unanswerable, question: "How do I set the colour of a bar chart in matplotlib?", gold: []}
+- {id: t46, split: test, type: unanswerable, question: "How do I undo the last commit in Git?", gold: []}
+- {id: t47, split: test, type: unanswerable, question: "How do I manage state in a React component?", gold: []}
+- {id: t48, split: test, type: unanswerable, question: "What is the GST rate on laptops in India?", gold: []}

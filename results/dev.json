@@ -1,0 +1,1965 @@
+{
+ "split": "dev",
+ "chat_model": "qwen3:4b",
+ "embed_model": "nomic-embed-text",
+ "top_k": 5,
+ "retrieval": {
+  "bm25_plain": [
+   {
+    "id": "d01",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.8810840008663945,
+    "top5": [
+     "pathlib.Path.touch",
+     "os.pathconf",
+     "shutil.which",
+     "os.remove",
+     "os.unlink"
+    ]
+   },
+   {
+    "id": "d02",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.08391599840251729,
+    "top5": [
+     "functools.lru_cache",
+     "queue.Queue",
+     "functools",
+     "asyncio.Queue.full",
+     "functools.singledispatchmethod.register"
+    ]
+   },
+   {
+    "id": "d03",
+    "type": "keyword",
+    "rank": 2,
+    "ms": 0.05954200241831131,
+    "top5": [
+     "json",
+     "json.dumps",
+     "json.dump",
+     "json.JSONEncoder",
+     "json.JSONDecoder.raw_decode"
+    ]
+   },
+   {
+    "id": "d04",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.08845900083542801,
+    "top5": [
+     "heapq.nlargest",
+     "heapq.heapify",
+     "heapq.heappop",
+     "heapq.heappush",
+     "heapq.heappushpop"
+    ]
+   },
+   {
+    "id": "d05",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.03137499879812822,
+    "top5": [
+     "secrets.token_hex",
+     "secrets.token_urlsafe",
+     "secrets.token_bytes",
+     "socket.SocketType.recvfrom_into",
+     "secrets"
+    ]
+   },
+   {
+    "id": "d06",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.029000002541579306,
+    "top5": [
+     "copy.deepcopy",
+     "copy",
+     "dataclasses.astuple",
+     "dataclasses.asdict",
+     "copy.copy"
+    ]
+   },
+   {
+    "id": "d07",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.02870800017262809,
+    "top5": [
+     "tempfile.TemporaryDirectory",
+     "os.path.split",
+     "zipfile.ZipFile.mkdir",
+     "asyncio.Runner.run",
+     "bytearray.translate"
+    ]
+   },
+   {
+    "id": "d08",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.06025000038789585,
+    "top5": [
+     "os.getgrouplist",
+     "ImportError",
+     "typing.BinaryIO",
+     "typing.TextIO",
+     "string.capwords"
+    ]
+   },
+   {
+    "id": "d09",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.058833000366576016,
+    "top5": [
+     "collections.UserList.count",
+     "asyncio.Queue.join",
+     "traceback.format_list",
+     "queue.Queue.join",
+     "list.sort"
+    ]
+   },
+   {
+    "id": "d10",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.04037500184495002,
+    "top5": [
+     "calendar.monthrange",
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.Calendar.itermonthdays",
+     "calendar.Calendar.monthdayscalendar",
+     "calendar.Calendar.itermonthdays2"
+    ]
+   },
+   {
+    "id": "d11",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 0.06675000258837827,
+    "top5": [
+     "asyncio.gather",
+     "asyncio.as_completed",
+     "time.struct_time",
+     "datetime.datetime.time",
+     "datetime.datetime.timetz"
+    ]
+   },
+   {
+    "id": "d12",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.06208299964782782,
+    "top5": [
+     "calendar.TextCalendar.formatmonth",
+     "inspect.cleandoc",
+     "calendar.TextCalendar.formatyear",
+     "argparse.ArgumentTypeError",
+     "enum.global_enum_repr"
+    ]
+   },
+   {
+    "id": "d13",
+    "type": "paraphrase",
+    "rank": 2,
+    "ms": 0.04170900137978606,
+    "top5": [
+     "zipfile.ZipFile.read",
+     "getpass.getpass",
+     "os.device_encoding",
+     "getpass",
+     "getpass.getuser"
+    ]
+   },
+   {
+    "id": "d14",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.049791000492405146,
+    "top5": [
+     "socket.inet_ntop",
+     "socket.inet_pton",
+     "socket.inet_ntoa",
+     "os.path.split",
+     "inspect.getfullargspec"
+    ]
+   },
+   {
+    "id": "d15",
+    "type": "paraphrase",
+    "rank": 5,
+    "ms": 0.07745800030534156,
+    "top5": [
+     "sorted",
+     "heapq.merge",
+     "bisect.insort",
+     "bisect.insort_left",
+     "bisect.bisect"
+    ]
+   },
+   {
+    "id": "d16",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.05004100239602849,
+    "top5": [
+     "open",
+     "struct",
+     "re.split",
+     "bytearray.split",
+     "bytes.split"
+    ]
+   }
+  ],
+  "bm25_code_aware": [
+   {
+    "id": "d01",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.09683399912319146,
+    "top5": [
+     "pathlib.Path.touch",
+     "os.pathconf",
+     "NotImplementedError",
+     "shutil.which",
+     "pathlib.Path.samefile"
+    ]
+   },
+   {
+    "id": "d02",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.08629099829704501,
+    "top5": [
+     "functools.lru_cache",
+     "functools.cache",
+     "queue.Queue",
+     "functools",
+     "asyncio.Queue.full"
+    ]
+   },
+   {
+    "id": "d03",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.057957997341873124,
+    "top5": [
+     "json.dumps",
+     "json",
+     "json.dump",
+     "json.JSONEncoder",
+     "json.JSONEncoder.encode"
+    ]
+   },
+   {
+    "id": "d04",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.09329199747298844,
+    "top5": [
+     "heapq.nlargest",
+     "heapq.heapify",
+     "heapq.heappop",
+     "heapq.heappush",
+     "heapq.heappushpop"
+    ]
+   },
+   {
+    "id": "d05",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.03925000055460259,
+    "top5": [
+     "secrets.token_hex",
+     "secrets.token_urlsafe",
+     "secrets.token_bytes",
+     "shlex.shlex.push_token",
+     "shlex.shlex.get_token"
+    ]
+   },
+   {
+    "id": "d06",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 0.034665998100535944,
+    "top5": [
+     "copy.deepcopy",
+     "copy",
+     "dataclasses.astuple",
+     "dataclasses.asdict",
+     "hmac.HMAC.copy"
+    ]
+   },
+   {
+    "id": "d07",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.032500000088475645,
+    "top5": [
+     "tempfile.TemporaryDirectory",
+     "os.path.split",
+     "tempfile.NamedTemporaryFile",
+     "asyncio.Runner.run",
+     "os.path.splitext"
+    ]
+   },
+   {
+    "id": "d08",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.0609580019954592,
+    "top5": [
+     "collections.UserList",
+     "os.getgrouplist",
+     "typing.is_typeddict",
+     "ImportError",
+     "string.capwords"
+    ]
+   },
+   {
+    "id": "d09",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.060874997870996594,
+    "top5": [
+     "collections.UserList.count",
+     "asyncio.Queue.join",
+     "queue.Queue.join",
+     "traceback.format_list",
+     "list.sort"
+    ]
+   },
+   {
+    "id": "d10",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.04870799966738559,
+    "top5": [
+     "calendar.monthrange",
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.Calendar.itermonthdays",
+     "calendar.Calendar.monthdayscalendar",
+     "calendar.Calendar.itermonthdays2"
+    ]
+   },
+   {
+    "id": "d11",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 0.066917000367539,
+    "top5": [
+     "asyncio.gather",
+     "asyncio.as_completed",
+     "time.struct_time",
+     "datetime.datetime.time",
+     "datetime.datetime.timetz"
+    ]
+   },
+   {
+    "id": "d12",
+    "type": "paraphrase",
+    "rank": 8,
+    "ms": 0.06237499837880023,
+    "top5": [
+     "inspect.cleandoc",
+     "calendar.TextCalendar.formatmonth",
+     "calendar.TextCalendar.formatyear",
+     "str.splitlines",
+     "collections.deque.remove"
+    ]
+   },
+   {
+    "id": "d13",
+    "type": "paraphrase",
+    "rank": 2,
+    "ms": 0.04895899837720208,
+    "top5": [
+     "zipfile.ZipFile.read",
+     "getpass.getpass",
+     "os.device_encoding",
+     "os.terminal_size",
+     "shutil.get_terminal_size"
+    ]
+   },
+   {
+    "id": "d14",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.05387500277720392,
+    "top5": [
+     "socket.inet_ntop",
+     "socket.inet_ntoa",
+     "socket.inet_pton",
+     "os.path.split",
+     "inspect.getfullargspec"
+    ]
+   },
+   {
+    "id": "d15",
+    "type": "paraphrase",
+    "rank": 5,
+    "ms": 0.07700000060140155,
+    "top5": [
+     "sorted",
+     "heapq.merge",
+     "bisect.insort",
+     "bisect.insort_left",
+     "bisect.bisect"
+    ]
+   },
+   {
+    "id": "d16",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 0.05012499968870543,
+    "top5": [
+     "open",
+     "struct",
+     "re.split",
+     "bytearray.split",
+     "bytes.split"
+    ]
+   }
+  ],
+  "dense": [
+   {
+    "id": "d01",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 23563.7953330006,
+    "top5": [
+     "pathlib.Path.touch",
+     "tempfile.TemporaryFile",
+     "tempfile.mktemp",
+     "pathlib.Path",
+     "tempfile"
+    ]
+   },
+   {
+    "id": "d02",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 22.590291999222245,
+    "top5": [
+     "functools.lru_cache",
+     "functools.cache",
+     "asyncio.LifoQueue",
+     "queue.LifoQueue",
+     "queue.Queue"
+    ]
+   },
+   {
+    "id": "d03",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 17.244999999093125,
+    "top5": [
+     "json.dumps",
+     "json.dump",
+     "json",
+     "textwrap.indent",
+     "json.loads"
+    ]
+   },
+   {
+    "id": "d04",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 16.85258299767156,
+    "top5": [
+     "heapq.nlargest",
+     "heapq.nsmallest",
+     "heapq",
+     "heapq.heapify",
+     "heapq.heapreplace"
+    ]
+   },
+   {
+    "id": "d05",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 15.045042000565445,
+    "top5": [
+     "secrets.token_hex",
+     "secrets.token_bytes",
+     "secrets.token_urlsafe",
+     "secrets",
+     "bytes.fromhex"
+    ]
+   },
+   {
+    "id": "d06",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 127.73816600019927,
+    "top5": [
+     "copy.deepcopy",
+     "copy",
+     "copy.copy",
+     "shutil.copy2",
+     "collections.ChainMap.copy"
+    ]
+   },
+   {
+    "id": "d07",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 18.255082999530714,
+    "top5": [
+     "os.removedirs",
+     "os.remove",
+     "pathlib.Path.rmdir",
+     "os.unlink",
+     "os.renames"
+    ]
+   },
+   {
+    "id": "d08",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 20.50583399977768,
+    "top5": [
+     "difflib.get_close_matches",
+     "weakref.finalize.peek",
+     "difflib.SequenceMatcher",
+     "re.Pattern.findall",
+     "typing.TextIO"
+    ]
+   },
+   {
+    "id": "d09",
+    "type": "paraphrase",
+    "rank": 2,
+    "ms": 24.34358299797168,
+    "top5": [
+     "collections.UserList.count",
+     "collections.Counter",
+     "collections.Counter.most_common",
+     "operator.countOf",
+     "bytearray.count"
+    ]
+   },
+   {
+    "id": "d10",
+    "type": "paraphrase",
+    "rank": 4,
+    "ms": 22.118167002190603,
+    "top5": [
+     "calendar.Calendar.yeardayscalendar",
+     "calendar.Calendar.yeardays2calendar",
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.isleap",
+     "datetime.date.toordinal"
+    ]
+   },
+   {
+    "id": "d11",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 21.60879100119928,
+    "top5": [
+     "asyncio.gather",
+     "asyncio.run_coroutine_threadsafe",
+     "inspect.getcoroutinelocals",
+     "asyncio.Runner.run",
+     "asyncio.BaseEventLoop.run_until_complete"
+    ]
+   },
+   {
+    "id": "d12",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 24.623375000373926,
+    "top5": [
+     "textwrap.dedent",
+     "re",
+     "textwrap.indent",
+     "inspect.cleandoc",
+     "input"
+    ]
+   },
+   {
+    "id": "d13",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 22.53141700202832,
+    "top5": [
+     "getpass.getpass",
+     "getpass",
+     "shutil.get_terminal_size",
+     "zipfile.ZipFile.read",
+     "getpass.getuser"
+    ]
+   },
+   {
+    "id": "d14",
+    "type": "paraphrase",
+    "rank": 2,
+    "ms": 24.799082999379607,
+    "top5": [
+     "str.maketrans",
+     "urllib.parse.urlencode",
+     "urllib.request.HTTPPasswordMgr.reduce_uri",
+     "vars",
+     "socket.getaddrinfo"
+    ]
+   },
+   {
+    "id": "d15",
+    "type": "paraphrase",
+    "rank": 5,
+    "ms": 24.7603749994596,
+    "top5": [
+     "list.sort",
+     "sorted",
+     "bisect.insort_left",
+     "bisect.insort",
+     "bisect.bisect"
+    ]
+   },
+   {
+    "id": "d16",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 26.811709001776762,
+    "top5": [
+     "re.split",
+     "heapq.merge",
+     "bytes.split",
+     "str.split",
+     "textwrap.TextWrapper"
+    ]
+   }
+  ],
+  "hybrid": [
+   {
+    "id": "d01",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 38.324416000250494,
+    "top5": [
+     "pathlib.Path.touch",
+     "os.unlink",
+     "os.utime",
+     "os.chown",
+     "os.remove"
+    ]
+   },
+   {
+    "id": "d02",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 31.711624997114995,
+    "top5": [
+     "functools.lru_cache",
+     "functools.cache",
+     "queue.Queue",
+     "asyncio.LifoQueue",
+     "asyncio.Queue.full"
+    ]
+   },
+   {
+    "id": "d03",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 28.056709001248237,
+    "top5": [
+     "json.dumps",
+     "json.dump",
+     "json",
+     "json.loads",
+     "json.JSONDecoder.raw_decode"
+    ]
+   },
+   {
+    "id": "d04",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 30.03862500190735,
+    "top5": [
+     "heapq.nlargest",
+     "heapq.heapify",
+     "heapq.nsmallest",
+     "heapq.heappush",
+     "heapq"
+    ]
+   },
+   {
+    "id": "d05",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 33.865916997456225,
+    "top5": [
+     "secrets.token_hex",
+     "secrets.token_bytes",
+     "secrets.token_urlsafe",
+     "secrets",
+     "shlex.shlex.get_token"
+    ]
+   },
+   {
+    "id": "d06",
+    "type": "keyword",
+    "rank": 1,
+    "ms": 37.95529199851444,
+    "top5": [
+     "copy.deepcopy",
+     "copy",
+     "copy.copy",
+     "hmac.HMAC.copy",
+     "collections.ChainMap.copy"
+    ]
+   },
+   {
+    "id": "d07",
+    "type": "paraphrase",
+    "rank": 5,
+    "ms": 35.171583000192186,
+    "top5": [
+     "tempfile.TemporaryDirectory",
+     "tempfile.NamedTemporaryFile",
+     "os.renames",
+     "zipfile.ZipFile.mkdir",
+     "shutil.rmtree"
+    ]
+   },
+   {
+    "id": "d08",
+    "type": "paraphrase",
+    "rank": 9,
+    "ms": 33.347124997817446,
+    "top5": [
+     "typing.TextIO",
+     "typing.BinaryIO",
+     "typing.is_typeddict",
+     "difflib.SequenceMatcher.find_longest_match",
+     "textwrap.TextWrapper"
+    ]
+   },
+   {
+    "id": "d09",
+    "type": "paraphrase",
+    "rank": 2,
+    "ms": 34.250707998580765,
+    "top5": [
+     "collections.UserList.count",
+     "collections.Counter",
+     "threading.active_count",
+     "range.count",
+     "collections.UserList.pop"
+    ]
+   },
+   {
+    "id": "d10",
+    "type": "paraphrase",
+    "rank": 9,
+    "ms": 35.23470800064388,
+    "top5": [
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.Calendar.itermonthdays",
+     "calendar.Calendar.itermonthdays2",
+     "calendar.monthrange",
+     "calendar.Calendar.yeardayscalendar"
+    ]
+   },
+   {
+    "id": "d11",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 64.44679099877249,
+    "top5": [
+     "asyncio.gather",
+     "asyncio.as_completed",
+     "asyncio.BaseEventLoop.run_until_complete",
+     "asyncio.Runner.run",
+     "asyncio.Event.set"
+    ]
+   },
+   {
+    "id": "d12",
+    "type": "paraphrase",
+    "rank": 2,
+    "ms": 44.80150000017602,
+    "top5": [
+     "inspect.cleandoc",
+     "textwrap.dedent",
+     "str.strip",
+     "str.rstrip",
+     "str.splitlines"
+    ]
+   },
+   {
+    "id": "d13",
+    "type": "paraphrase",
+    "rank": 1,
+    "ms": 85.76587499919697,
+    "top5": [
+     "getpass.getpass",
+     "zipfile.ZipFile.read",
+     "shutil.get_terminal_size",
+     "getpass",
+     "getpass.getuser"
+    ]
+   },
+   {
+    "id": "d14",
+    "type": "paraphrase",
+    "rank": 5,
+    "ms": 103.38495899850386,
+    "top5": [
+     "inspect.getfullargspec",
+     "configparser",
+     "socket.inet_pton",
+     "socket.inet_ntop",
+     "urllib.parse.urlencode"
+    ]
+   },
+   {
+    "id": "d15",
+    "type": "paraphrase",
+    "rank": 5,
+    "ms": 66.28316700152936,
+    "top5": [
+     "sorted",
+     "bisect.insort",
+     "bisect.insort_left",
+     "heapq.merge",
+     "bisect.bisect"
+    ]
+   },
+   {
+    "id": "d16",
+    "type": "paraphrase",
+    "rank": null,
+    "ms": 41.49899999902118,
+    "top5": [
+     "re.split",
+     "bytes.split",
+     "bytearray.split",
+     "str.split",
+     "string.capwords"
+    ]
+   }
+  ]
+ },
+ "answers": {
+  "bm25_plain": [
+   {
+    "id": "d01",
+    "type": "keyword",
+    "question": "What does Path.touch do when the file is not there yet?",
+    "label": "correct",
+    "answer": "It creates the file with the given access mode if it doesn't exist.",
+    "citations": [
+     "pathlib.Path.touch"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.Path.touch",
+     "os.pathconf",
+     "shutil.which",
+     "os.remove",
+     "os.unlink"
+    ],
+    "seconds": 19.16
+   },
+   {
+    "id": "d02",
+    "type": "keyword",
+    "question": "How does functools.lru_cache behave when maxsize is None?",
+    "label": "correct",
+    "answer": "When maxsize is None, the LRU features are disabled and the as cache can grow without bound.",
+    "citations": [
+     "functools.lru_cache"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "functools.lru_cache",
+     "queue.Queue",
+     "functools",
+     "asyncio.Queue.full",
+     "functools.singledispatchmethod.register"
+    ],
+    "seconds": 21.3
+   },
+   {
+    "id": "d03",
+    "type": "keyword",
+    "question": "What does json.dumps do with the indent argument?",
+    "label": "correct",
+    "answer": "The `indent` argument in `json.dumps` specifies the number of spaces to indent each level of the JSON structure when pretty-printing. If `indent` is a non-negative integer, it pretty-prints the JSON with that indent level; an indent level of 0 only inserts newlines. The most compact representation uses `None` for indent.",
+    "citations": [
+     "json",
+     "json.dumps",
+     "json.dump"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "json",
+     "json.dumps",
+     "json.dump",
+     "json.JSONEncoder",
+     "json.JSONDecoder.raw_decode"
+    ],
+    "seconds": 50.43
+   },
+   {
+    "id": "d04",
+    "type": "keyword",
+    "question": "What does heapq.nlargest return?",
+    "label": "correct",
+    "answer": "The n largest elements from the iterable, sorted in descending order.",
+    "citations": [
+     "heapq.nlargest"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "heapq.nlargest",
+     "heapq.heapify",
+     "heapq.heappop",
+     "heapq.heappush",
+     "heapq.heappushpop"
+    ],
+    "seconds": 16.15
+   },
+   {
+    "id": "d05",
+    "type": "keyword",
+    "question": "What does nbytes control in secrets.token_hex?",
+    "label": "correct",
+    "answer": "The number of random bytes to generate. The string will have *nbytes* random bytes, each converted to two hex digits.",
+    "citations": [
+     "secrets.token_hex"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "secrets.token_hex",
+     "secrets.token_urlsafe",
+     "secrets.token_bytes",
+     "socket.SocketType.recvfrom_into",
+     "secrets"
+    ],
+    "seconds": 23.11
+   },
+   {
+    "id": "d06",
+    "type": "keyword",
+    "question": "What does copy.deepcopy do?",
+    "label": "correct",
+    "answer": "copy.deepcopy(x, memo=None, _nil=[]) creates a deep copy of an arbitrary Python object, meaning it recursively copies all nested objects to form a new independent copy. This avoids reference cycles and ensures that the copy is completely independent of the original object.",
+    "citations": [
+     "copy.deepcopy",
+     "copy"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "copy.deepcopy",
+     "copy",
+     "dataclasses.astuple",
+     "dataclasses.asdict",
+     "copy.copy"
+    ],
+    "seconds": 40.62
+   },
+   {
+    "id": "d07",
+    "type": "paraphrase",
+    "question": "How do I delete a folder and everything inside it?",
+    "label": "missed_and_guessed",
+    "answer": "Use the `tempfile.TemporaryDirectory` context manager with `delete=False` to delete a folder and everything inside it. This is because the context manager automatically removes the directory and its contents upon exiting the context, but you can set `delete=False` to prevent deletion.",
+    "citations": [
+     "tempfile.TemporaryDirectory"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "tempfile.TemporaryDirectory",
+     "os.path.split",
+     "zipfile.ZipFile.mkdir",
+     "asyncio.Runner.run",
+     "bytearray.translate"
+    ],
+    "seconds": 28.9
+   },
+   {
+    "id": "d08",
+    "type": "paraphrase",
+    "question": "I want to find the spelling closest to what the user typed from a list of valid words.",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.getgrouplist",
+     "ImportError",
+     "typing.BinaryIO",
+     "typing.TextIO",
+     "string.capwords"
+    ],
+    "seconds": 10.32
+   },
+   {
+    "id": "d09",
+    "type": "paraphrase",
+    "question": "How can I count how often each item occurs in a list?",
+    "label": "missed_and_guessed",
+    "answer": "Use the list.count() method to count occurrences of a specific item in a list.",
+    "citations": [
+     "collections.UserList.count"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "collections.UserList.count",
+     "asyncio.Queue.join",
+     "traceback.format_list",
+     "queue.Queue.join",
+     "list.sort"
+    ],
+    "seconds": 24.05
+   },
+   {
+    "id": "d10",
+    "type": "paraphrase",
+    "question": "How do I check whether a year has 366 days?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "calendar.monthrange",
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.Calendar.itermonthdays",
+     "calendar.Calendar.monthdayscalendar",
+     "calendar.Calendar.itermonthdays2"
+    ],
+    "seconds": 14.3
+   },
+   {
+    "id": "d11",
+    "type": "paraphrase",
+    "question": "Run several coroutines at the same time and collect all of their results.",
+    "label": "correct",
+    "answer": "Use asyncio.gather() to run multiple coroutines concurrently and collect results. This function returns a future that aggregates results from the given coroutines/futures.",
+    "citations": [
+     "asyncio.gather"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.gather",
+     "asyncio.as_completed",
+     "time.struct_time",
+     "datetime.datetime.time",
+     "datetime.datetime.timetz"
+    ],
+    "seconds": 22.28
+   },
+   {
+    "id": "d12",
+    "type": "paraphrase",
+    "question": "Remove the shared indentation from a multi-line string.",
+    "label": "missed_and_guessed",
+    "answer": "Use the `inspect.cleandoc` function to remove shared indentation from a multi-line string.",
+    "citations": [
+     "inspect.cleandoc"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "calendar.TextCalendar.formatmonth",
+     "inspect.cleandoc",
+     "calendar.TextCalendar.formatyear",
+     "argparse.ArgumentTypeError",
+     "enum.global_enum_repr"
+    ],
+    "seconds": 13.58
+   },
+   {
+    "id": "d13",
+    "type": "paraphrase",
+    "question": "How do I read a password from the terminal without showing it on screen?",
+    "label": "correct",
+    "answer": "Use getpass.getpass() to prompt for a password without echoing it on the screen. This function is described in passages [2] and [4].",
+    "citations": [
+     "getpass.getpass",
+     "getpass"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "zipfile.ZipFile.read",
+     "getpass.getpass",
+     "os.device_encoding",
+     "getpass",
+     "getpass.getuser"
+    ],
+    "seconds": 21.24
+   },
+   {
+    "id": "d14",
+    "type": "paraphrase",
+    "question": "Convert a dictionary of parameters into the part of a web address after the question mark.",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "socket.inet_ntop",
+     "socket.inet_pton",
+     "socket.inet_ntoa",
+     "os.path.split",
+     "inspect.getfullargspec"
+    ],
+    "seconds": 14.67
+   },
+   {
+    "id": "d15",
+    "type": "paraphrase",
+    "question": "Where in a sorted list should a new value go so the list stays sorted?",
+    "label": "correct",
+    "answer": "Use bisect.bisect to find the index where the new value should be inserted to maintain sorted order. The function returns the index where the value should be inserted to keep the list sorted, with the condition that all elements before the index are <= the value and all elements after are > the value.",
+    "citations": [
+     "bisect.bisect"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "sorted",
+     "heapq.merge",
+     "bisect.insort",
+     "bisect.insort_left",
+     "bisect.bisect"
+    ],
+    "seconds": 34.65
+   },
+   {
+    "id": "d16",
+    "type": "paraphrase",
+    "question": "How do I split a big list into fixed-size chunks?",
+    "label": "missed_and_guessed",
+    "answer": "Use the `itertools.islice` function to split a list into fixed-size chunks. This function takes the iterable, the start index, and the size of the chunk, and returns an iterator that yields chunks of the specified size.",
+    "citations": [
+     "open"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "open",
+     "struct",
+     "re.split",
+     "bytearray.split",
+     "bytes.split"
+    ],
+    "seconds": 31.54
+   },
+   {
+    "id": "d17",
+    "type": "unanswerable",
+    "question": "How do I create a DataFrame from a CSV file in pandas?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "csv.register_dialect",
+     "csv.Sniffer",
+     "csv.writer",
+     "csv.excel",
+     "csv.unix_dialect"
+    ],
+    "seconds": 8.33
+   },
+   {
+    "id": "d18",
+    "type": "unanswerable",
+    "question": "How do I define a route with a path parameter in Flask?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.PurePath.relative_to",
+     "inspect.Parameter",
+     "types",
+     "types.DynamicClassAttribute",
+     "inspect.Parameter.empty"
+    ],
+    "seconds": 17.64
+   },
+   {
+    "id": "d19",
+    "type": "unanswerable",
+    "question": "How do I centre a div with CSS?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "calendar.HTMLCalendar.formatyearpage",
+     "divmod"
+    ],
+    "seconds": 8.2
+   },
+   {
+    "id": "d20",
+    "type": "unanswerable",
+    "question": "Which learning rate should I use to fine-tune a transformer in PyTorch?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "typing.TypeVarTuple",
+     "csv",
+     "os.utime",
+     "os.access",
+     "json.dump"
+    ],
+    "seconds": 26.54
+   }
+  ],
+  "dense": [
+   {
+    "id": "d01",
+    "type": "keyword",
+    "question": "What does Path.touch do when the file is not there yet?",
+    "label": "correct",
+    "answer": "It creates a new file with the specified access mode if it doesn't exist.",
+    "citations": [
+     "pathlib.Path.touch"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.Path.touch",
+     "tempfile.TemporaryFile",
+     "tempfile.mktemp",
+     "pathlib.Path",
+     "tempfile"
+    ],
+    "seconds": 20.8
+   },
+   {
+    "id": "d02",
+    "type": "keyword",
+    "question": "How does functools.lru_cache behave when maxsize is None?",
+    "label": "correct",
+    "answer": "When maxsize is None, the LRU features are disabled and the cache can grow without bound.",
+    "citations": [
+     "functools.lru_cache"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "functools.lru_cache",
+     "functools.cache",
+     "asyncio.LifoQueue",
+     "queue.LifoQueue",
+     "queue.Queue"
+    ],
+    "seconds": 15.14
+   },
+   {
+    "id": "d03",
+    "type": "keyword",
+    "question": "What does json.dumps do with the indent argument?",
+    "label": "correct",
+    "answer": "The `indent` argument in `json.dumps` specifies the number of spaces to use for pretty-printing JSON elements and members. If `indent` is a non-negative integer, it pretty-prints the JSON with that indent level; an indent level of 0 only inserts newlines. The most compact representation uses `None` for indent.",
+    "citations": [
+     "json.dumps",
+     "json.dump"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "json.dumps",
+     "json.dump",
+     "json",
+     "textwrap.indent",
+     "json.loads"
+    ],
+    "seconds": 61.52
+   },
+   {
+    "id": "d04",
+    "type": "keyword",
+    "question": "What does heapq.nlargest return?",
+    "label": "correct",
+    "answer": "The n largest elements in a dataset, as a list. The function is heapq.nlargest.",
+    "citations": [
+     "heapq.nlargest"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "heapq.nlargest",
+     "heapq.nsmallest",
+     "heapq",
+     "heapq.heapify",
+     "heapq.heapreplace"
+    ],
+    "seconds": 25.34
+   },
+   {
+    "id": "d05",
+    "type": "keyword",
+    "question": "What does nbytes control in secrets.token_hex?",
+    "label": "correct",
+    "answer": "The number of random bytes to generate. The string will have *nbytes* random bytes, each converted to two hex digits.",
+    "citations": [
+     "secrets.token_hex"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "secrets.token_hex",
+     "secrets.token_bytes",
+     "secrets.token_urlsafe",
+     "secrets",
+     "bytes.fromhex"
+    ],
+    "seconds": 17.0
+   },
+   {
+    "id": "d06",
+    "type": "keyword",
+    "question": "What does copy.deepcopy do?",
+    "label": "correct",
+    "answer": "copy.deepcopy(x, memo=None, _nil=[]) creates a deep copy of an arbitrary Python object, meaning it recursively copies all nested objects to form a new independent copy. This avoids issues with shared references and recursive structures that shallow copies might encounter.",
+    "citations": [
+     "copy.deepcopy"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "copy.deepcopy",
+     "copy",
+     "copy.copy",
+     "shutil.copy2",
+     "collections.ChainMap.copy"
+    ],
+    "seconds": 21.38
+   },
+   {
+    "id": "d07",
+    "type": "paraphrase",
+    "question": "How do I delete a folder and everything inside it?",
+    "label": "missed_and_guessed",
+    "answer": "Use os.rmdir() to delete an empty folder, but for non-empty folders, use os.removedirs() to recursively remove the folder and all empty subdirectories. This is described in passages [1] and [3].",
+    "citations": [
+     "os.removedirs",
+     "pathlib.Path.rmdir"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "os.removedirs",
+     "os.remove",
+     "pathlib.Path.rmdir",
+     "os.unlink",
+     "os.renames"
+    ],
+    "seconds": 29.42
+   },
+   {
+    "id": "d08",
+    "type": "paraphrase",
+    "question": "I want to find the spelling closest to what the user typed from a list of valid words.",
+    "label": "correct",
+    "answer": "Use difflib.get_close_matches() to find the closest spelling matches from a list of words.",
+    "citations": [
+     "difflib.get_close_matches"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "difflib.get_close_matches",
+     "weakref.finalize.peek",
+     "difflib.SequenceMatcher",
+     "re.Pattern.findall",
+     "typing.TextIO"
+    ],
+    "seconds": 30.25
+   },
+   {
+    "id": "d09",
+    "type": "paraphrase",
+    "question": "How can I count how often each item occurs in a list?",
+    "label": "correct",
+    "answer": "Use collections.Counter to count occurrences of items in a list. The Counter class is a dict subclass that counts hashable items and can be used with lists.",
+    "citations": [
+     "collections.Counter",
+     "collections.Counter.most_common"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "collections.UserList.count",
+     "collections.Counter",
+     "collections.Counter.most_common",
+     "operator.countOf",
+     "bytearray.count"
+    ],
+    "seconds": 30.06
+   },
+   {
+    "id": "d10",
+    "type": "paraphrase",
+    "question": "How do I check whether a year has 366 days?",
+    "label": "correct",
+    "answer": "Use the calendar.isleap(year) function to check if a year is a leap year, which has 366 days.",
+    "citations": [
+     "calendar.isleap"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "calendar.Calendar.yeardayscalendar",
+     "calendar.Calendar.yeardays2calendar",
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.isleap",
+     "datetime.date.toordinal"
+    ],
+    "seconds": 23.08
+   },
+   {
+    "id": "d11",
+    "type": "paraphrase",
+    "question": "Run several coroutines at the same time and collect all of their results.",
+    "label": "correct",
+    "answer": "Use asyncio.gather() to run several coroutines concurrently and collect their results. This function schedules coroutines in the event loop and returns a future with the results in the order of the original sequence.",
+    "citations": [
+     "asyncio.gather"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.gather",
+     "asyncio.run_coroutine_threadsafe",
+     "inspect.getcoroutinelocals",
+     "asyncio.Runner.run",
+     "asyncio.BaseEventLoop.run_until_complete"
+    ],
+    "seconds": 24.71
+   },
+   {
+    "id": "d12",
+    "type": "paraphrase",
+    "question": "Remove the shared indentation from a multi-line string.",
+    "label": "correct",
+    "answer": "Use textwrap.dedent(text) to remove common leading whitespace from every line in a multi-line string.",
+    "citations": [
+     "textwrap.dedent"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "textwrap.dedent",
+     "re",
+     "textwrap.indent",
+     "inspect.cleandoc",
+     "input"
+    ],
+    "seconds": 33.05
+   },
+   {
+    "id": "d13",
+    "type": "paraphrase",
+    "question": "How do I read a password from the terminal without showing it on screen?",
+    "label": "correct",
+    "answer": "Use getpass.getpass(prompt='Password: ', stream=None) to prompt for a password without echoing it on the screen.",
+    "citations": [
+     "getpass.getpass",
+     "getpass"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "getpass.getpass",
+     "getpass",
+     "shutil.get_terminal_size",
+     "zipfile.ZipFile.read",
+     "getpass.getuser"
+    ],
+    "seconds": 27.57
+   },
+   {
+    "id": "d14",
+    "type": "paraphrase",
+    "question": "Convert a dictionary of parameters into the part of a web address after the question mark.",
+    "label": "correct",
+    "answer": "Use urllib.parse.urlencode() to convert a dictionary of parameters into a URL query string. This will produce the part of a web address after the question mark.",
+    "citations": [
+     "urllib.parse.urlencode"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "str.maketrans",
+     "urllib.parse.urlencode",
+     "urllib.request.HTTPPasswordMgr.reduce_uri",
+     "vars",
+     "socket.getaddrinfo"
+    ],
+    "seconds": 38.77
+   },
+   {
+    "id": "d15",
+    "type": "paraphrase",
+    "question": "Where in a sorted list should a new value go so the list stays sorted?",
+    "label": "correct",
+    "answer": "Use bisect.bisect to find the index where the new value should be inserted to maintain the sorted order. The function returns the index i such that all elements before i are <= x and all elements after i are > x.",
+    "citations": [
+     "bisect.bisect"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "list.sort",
+     "sorted",
+     "bisect.insort_left",
+     "bisect.insort",
+     "bisect.bisect"
+    ],
+    "seconds": 33.22
+   },
+   {
+    "id": "d16",
+    "type": "paraphrase",
+    "question": "How do I split a big list into fixed-size chunks?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "re.split",
+     "heapq.merge",
+     "bytes.split",
+     "str.split",
+     "textwrap.TextWrapper"
+    ],
+    "seconds": 24.66
+   },
+   {
+    "id": "d17",
+    "type": "unanswerable",
+    "question": "How do I create a DataFrame from a CSV file in pandas?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "csv",
+     "csv.writer",
+     "difflib.HtmlDiff.make_file",
+     "csv.reader",
+     "difflib.HtmlDiff.make_table"
+    ],
+    "seconds": 31.3
+   },
+   {
+    "id": "d18",
+    "type": "unanswerable",
+    "question": "How do I define a route with a path parameter in Flask?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.Path",
+     "pathlib.PurePath.with_segments",
+     "pathlib.PurePath.joinpath",
+     "pathlib.Path.lchmod",
+     "pathlib.WindowsPath"
+    ],
+    "seconds": 17.75
+   },
+   {
+    "id": "d19",
+    "type": "unanswerable",
+    "question": "How do I centre a div with CSS?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "str.center",
+     "bytearray.center",
+     "difflib.HtmlDiff",
+     "csv",
+     "collections.deque.append"
+    ],
+    "seconds": 21.3
+   },
+   {
+    "id": "d20",
+    "type": "unanswerable",
+    "question": "Which learning rate should I use to fine-tune a transformer in PyTorch?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "unittest.mock.patch",
+     "unittest.mock.NonCallableMock.configure_mock",
+     "unittest.mock.create_autospec",
+     "subprocess.run",
+     "unittest.mock.Mock"
+    ],
+    "seconds": 36.36
+   }
+  ],
+  "hybrid": [
+   {
+    "id": "d01",
+    "type": "keyword",
+    "question": "What does Path.touch do when the file is not there yet?",
+    "label": "correct",
+    "answer": "It creates the file with the given access mode if it doesn't exist.",
+    "citations": [
+     "pathlib.Path.touch"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.Path.touch",
+     "os.unlink",
+     "os.utime",
+     "os.chown",
+     "os.remove"
+    ],
+    "seconds": 27.18
+   },
+   {
+    "id": "d02",
+    "type": "keyword",
+    "question": "How does functools.lru_cache behave when maxsize is None?",
+    "label": "correct",
+    "answer": "When maxsize is None, the LRU features are disabled and the as cache can grow without bound.",
+    "citations": [
+     "functools.lru_cache"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "functools.lru_cache",
+     "functools.cache",
+     "queue.Queue",
+     "asyncio.LifoQueue",
+     "asyncio.Queue.full"
+    ],
+    "seconds": 12.0
+   },
+   {
+    "id": "d03",
+    "type": "keyword",
+    "question": "What does json.dumps do with the indent argument?",
+    "label": "correct",
+    "answer": "The `indent` argument in `json.dumps` specifies the number of spaces to use for pretty-printing JSON elements and objects. If `indent` is a non-negative integer, JSON array elements and object members will be pretty-printed with that indent level. An indent level of 0 will only insert newlines.",
+    "citations": [
+     "json.dumps",
+     "json.dump"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "json.dumps",
+     "json.dump",
+     "json",
+     "json.loads",
+     "json.JSONDecoder.raw_decode"
+    ],
+    "seconds": 26.72
+   },
+   {
+    "id": "d04",
+    "type": "keyword",
+    "question": "What does heapq.nlargest return?",
+    "label": "correct",
+    "answer": "The n largest elements in a dataset",
+    "citations": [
+     "heapq.nlargest"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "heapq.nlargest",
+     "heapq.heapify",
+     "heapq.nsmallest",
+     "heapq.heappush",
+     "heapq"
+    ],
+    "seconds": 10.02
+   },
+   {
+    "id": "d05",
+    "type": "keyword",
+    "question": "What does nbytes control in secrets.token_hex?",
+    "label": "correct",
+    "answer": "The number of random bytes to generate. The string will have *nbytes* random bytes, each converted to two hex digits.",
+    "citations": [
+     "secrets.token_hex"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "secrets.token_hex",
+     "secrets.token_bytes",
+     "secrets.token_urlsafe",
+     "secrets",
+     "shlex.shlex.get_token"
+    ],
+    "seconds": 12.64
+   },
+   {
+    "id": "d06",
+    "type": "keyword",
+    "question": "What does copy.deepcopy do?",
+    "label": "correct",
+    "answer": "It creates a deep copy of an arbitrary Python object, meaning it recursively copies all nested objects to form a completely independent copy.",
+    "citations": [
+     "copy.deepcopy"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "copy.deepcopy",
+     "copy",
+     "copy.copy",
+     "hmac.HMAC.copy",
+     "collections.ChainMap.copy"
+    ],
+    "seconds": 11.46
+   },
+   {
+    "id": "d07",
+    "type": "paraphrase",
+    "question": "How do I delete a folder and everything inside it?",
+    "label": "correct",
+    "answer": "Use shutil.rmtree() to recursively delete a directory tree. This function is used for deleting a folder and everything inside it.",
+    "citations": [
+     "shutil.rmtree"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "tempfile.TemporaryDirectory",
+     "tempfile.NamedTemporaryFile",
+     "os.renames",
+     "zipfile.ZipFile.mkdir",
+     "shutil.rmtree"
+    ],
+    "seconds": 34.23
+   },
+   {
+    "id": "d08",
+    "type": "paraphrase",
+    "question": "I want to find the spelling closest to what the user typed from a list of valid words.",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "typing.TextIO",
+     "typing.BinaryIO",
+     "typing.is_typeddict",
+     "difflib.SequenceMatcher.find_longest_match",
+     "textwrap.TextWrapper"
+    ],
+    "seconds": 25.1
+   },
+   {
+    "id": "d09",
+    "type": "paraphrase",
+    "question": "How can I count how often each item occurs in a list?",
+    "label": "correct",
+    "answer": "Use the Counter class from the collections module. It counts occurrences of hashable items and provides methods like most_common() to get the most frequent items. The exact function to use is collections.Counter.",
+    "citations": [
+     "collections.Counter"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "collections.UserList.count",
+     "collections.Counter",
+     "threading.active_count",
+     "range.count",
+     "collections.UserList.pop"
+    ],
+    "seconds": 17.91
+   },
+   {
+    "id": "d10",
+    "type": "paraphrase",
+    "question": "How do I check whether a year has 366 days?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "calendar.Calendar.yeardatescalendar",
+     "calendar.Calendar.itermonthdays",
+     "calendar.Calendar.itermonthdays2",
+     "calendar.monthrange",
+     "calendar.Calendar.yeardayscalendar"
+    ],
+    "seconds": 14.74
+   },
+   {
+    "id": "d11",
+    "type": "paraphrase",
+    "question": "Run several coroutines at the same time and collect all of their results.",
+    "label": "correct",
+    "answer": "Use asyncio.gather() to run multiple coroutines concurrently and collect results. This function handles the scheduling and aggregation of results from coroutines/futures.",
+    "citations": [
+     "asyncio.gather"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "asyncio.gather",
+     "asyncio.as_completed",
+     "asyncio.BaseEventLoop.run_until_complete",
+     "asyncio.Runner.run",
+     "asyncio.Event.set"
+    ],
+    "seconds": 29.74
+   },
+   {
+    "id": "d12",
+    "type": "paraphrase",
+    "question": "Remove the shared indentation from a multi-line string.",
+    "label": "correct",
+    "answer": "Use textwrap.dedent() to remove shared indentation from a multi-line string.",
+    "citations": [
+     "textwrap.dedent"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "inspect.cleandoc",
+     "textwrap.dedent",
+     "str.strip",
+     "str.rstrip",
+     "str.splitlines"
+    ],
+    "seconds": 22.61
+   },
+   {
+    "id": "d13",
+    "type": "paraphrase",
+    "question": "How do I read a password from the terminal without showing it on screen?",
+    "label": "correct",
+    "answer": "Use getpass.getpass(prompt='Password: ', stream=None) to prompt for a password without echoing it on the screen.",
+    "citations": [
+     "getpass.getpass",
+     "getpass"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "getpass.getpass",
+     "zipfile.ZipFile.read",
+     "shutil.get_terminal_size",
+     "getpass",
+     "getpass.getuser"
+    ],
+    "seconds": 25.01
+   },
+   {
+    "id": "d14",
+    "type": "paraphrase",
+    "question": "Convert a dictionary of parameters into the part of a web address after the question mark.",
+    "label": "correct",
+    "answer": "Use urllib.parse.urlencode() to convert a dictionary of parameters into the URL query string part.",
+    "citations": [
+     "urllib.parse.urlencode"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "inspect.getfullargspec",
+     "configparser",
+     "socket.inet_pton",
+     "socket.inet_ntop",
+     "urllib.parse.urlencode"
+    ],
+    "seconds": 33.77
+   },
+   {
+    "id": "d15",
+    "type": "paraphrase",
+    "question": "Where in a sorted list should a new value go so the list stays sorted?",
+    "label": "correct",
+    "answer": "Use bisect.bisect to find the index where the new value should be inserted to maintain sorted order.",
+    "citations": [
+     "bisect.bisect"
+    ],
+    "invalid_citations": 0,
+    "retrieved": [
+     "sorted",
+     "bisect.insort",
+     "bisect.insort_left",
+     "heapq.merge",
+     "bisect.bisect"
+    ],
+    "seconds": 34.81
+   },
+   {
+    "id": "d16",
+    "type": "paraphrase",
+    "question": "How do I split a big list into fixed-size chunks?",
+    "label": "missed_and_declined",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "re.split",
+     "bytes.split",
+     "bytearray.split",
+     "str.split",
+     "string.capwords"
+    ],
+    "seconds": 23.05
+   },
+   {
+    "id": "d17",
+    "type": "unanswerable",
+    "question": "How do I create a DataFrame from a CSV file in pandas?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "csv.writer",
+     "csv.reader",
+     "csv.register_dialect",
+     "traceback.StackSummary.extract",
+     "csv"
+    ],
+    "seconds": 29.29
+   },
+   {
+    "id": "d18",
+    "type": "unanswerable",
+    "question": "How do I define a route with a path parameter in Flask?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "pathlib.PurePath.relative_to",
+     "pathlib.Path",
+     "pathlib.Path.replace",
+     "pathlib.Path.rename",
+     "pathlib.WindowsPath"
+    ],
+    "seconds": 18.5
+   },
+   {
+    "id": "d19",
+    "type": "unanswerable",
+    "question": "How do I centre a div with CSS?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "calendar.HTMLCalendar.formatyearpage",
+     "divmod",
+     "str.center",
+     "bytearray.center",
+     "difflib.HtmlDiff"
+    ],
+    "seconds": 17.72
+   },
+   {
+    "id": "d20",
+    "type": "unanswerable",
+    "question": "Which learning rate should I use to fine-tune a transformer in PyTorch?",
+    "label": "correct",
+    "answer": "",
+    "citations": [],
+    "invalid_citations": 0,
+    "retrieved": [
+     "subprocess.run",
+     "unittest.mock.MagicMock",
+     "subprocess.check_output",
+     "unittest.mock.create_autospec",
+     "open"
+    ],
+    "seconds": 32.6
+   }
+  ]
+ }
+}
